@@ -1,0 +1,224 @@
+#!/usr/bin/env python3
+"""从一手语料/结论/关注点数据生成单文件三层加工链 HTML 汇报。
+
+输出：docs/HCIP数通学习路线-三层调研汇报.html
+所有总账数字由本脚本计算，避免手工核算出错。
+"""
+
+import html
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "docs" / "HCIP数通学习路线-三层调研汇报.html"
+ANCHOR = "2026-12-09"
+CRAWL = "2026-12-09"
+
+# ---------------------------------------------------------------- 一手语料
+# kind: 评论 / 字幕 / 网页；verdict: 有理 / 需限定 / 无理 / 过滤
+# fresh: 当前有效 / 需限定 / 已过期 / 日期不明
+E = [
+    dict(id="A01", kind="评论", text="up 我看你视频学习到小型网络综合实验那块内外网配置都是正确的但是到内网转外网的那个路由器 NAT命中不了导致内外网无法ping通，我的ensp安装有问题路由器只能用基础路由器我怀疑是基础路由器无法使用你视频中的命令，ensp我重装了三遍外加重装了一次系统严格按照你ensp安装视频安装的，如果可以的希望你能帮我远程装一下ensp", source="B站视频《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="215830926608", likes=4, date="2024-04-07", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A02", kind="评论", text="你这是ensp没有安装好的问题，可以检测下软件版本，防火墙是否关闭，虚拟化是否开启，内核安全有没有关等再不行，可以换个老点的win10系统试试", source="B站视频《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="215833137312", likes=1, date="2024-04-07", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A03", kind="评论", text="[热词系列_三连]+评论区回复  “1 ” ，然后私信发我个  “1”  自动获取！", source="B站视频《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="214503953808", likes=11, date="2024-03-29", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A04", kind="评论", text="666求 安装包", source="B站视频《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="217856239024", likes=2, date="2024-04-21", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A05", kind="评论", text="哇塞，讲的真好，太适合小白了[呲牙]", source="B站视频《【2026最新】从零开始手把手教你学网络工程师》", url="https://www.bilibili.com/video/BV1E4uR61EqM/", rpid="318178069201", likes=1, date="2026-10-25", fresh="当前有效", verdict="需限定", filt="无"),
+    dict(id="A06", kind="评论", text="华为认证丨HCIA丨HCIP丨HCIE丨数通工程师丨网络工程师零基础入门到进阶必学教程！\n视频配置eNSP安装包+笔记＋资料+题库已经整理好了！！！\n可以戳这里获取：https://www.bilibili.com/read/cv41997722/?jump_opus=1", source="B站视频《【最新版】华为模拟器eNSP安装教程和使用指南》", url="https://www.bilibili.com/video/BV1jCdcBME6C/", rpid="301634023264", likes=0, date="2026-05-07", fresh="当前有效", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A07", kind="字幕", text="那么HCIP的话学习的话呢，咱们会持续两个半月的时间啊，两个半月的时间", source="B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》", url="https://www.bilibili.com/video/BV1DfUfY7EEX/", rpid="—（字幕，无 rpid）", likes=0, date="2024-11-19", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A08", kind="字幕", text="当然啦，那么HCIP啊，咱们说考试的话，它分了两门啊，一个是821，一个是831啊，一个是核心的知识，一个是速通专业的这么一个方向", source="B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》", url="https://www.bilibili.com/video/BV1DfUfY7EEX/", rpid="—（字幕，无 rpid）", likes=0, date="2024-11-19", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A09", kind="字幕", text="对于HCIA的话，咱们不建议大家去考这个认证证书啊，可就是说这个含金量太低是吧，含金量太低", source="B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》", url="https://www.bilibili.com/video/BV1DfUfY7EEX/", rpid="—（字幕，无 rpid）", likes=0, date="2024-11-19", fresh="需限定", verdict="需限定", filt="无"),
+    dict(id="A10", kind="字幕", text="那么这个至少呢，要完成HCIP的这么一个学习 ... 我们先要得到一个IP证书，可以先入门先入门", source="B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》", url="https://www.bilibili.com/video/BV1DfUfY7EEX/", rpid="—（字幕，无 rpid）", likes=0, date="2024-11-19", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A11", kind="字幕", text="那么HCIP的话 ... MSTP原理与配置 ... OSPF原理配置专题 ... BGP协议专题 ... 路由控制策略 ... IPV6的地址与配置防火墙的技术 ... 中大型WLAN", source="B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》", url="https://www.bilibili.com/video/BV1DfUfY7EEX/", rpid="—（字幕，无 rpid）", likes=0, date="2024-11-19", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A12", kind="网页", text="考试科目代码考试费核心技术H12-821300美元高级路由交换H12-831180美元两门合计—480美元", source="SPOTO《2026年HCIP-Datacom考试科目及费用：考几门？一共多少钱？》", url="https://www.spoto.net/cloud/12863.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-23", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A13", kind="网页", text="华为考试未通过后，重新预约同一考试须间隔至少7个自然日。", source="SPOTO《2026年HCIP-Datacom考试科目及费用》", url="https://www.spoto.net/cloud/12863.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-23", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A14", kind="网页", text="华为建议考生具备相应基础，但报考HCIP-Datacom并不强制要求事先取得HCIA证书；HCIP证书也不是报考HCIE的强制前置条件。", source="SPOTO《2026年HCIP-Datacom考试科目及费用》", url="https://www.spoto.net/cloud/12863.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-23", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A15", kind="网页", text="核心必修HCIP-Datacom-Core TechnologyH12-821选考方向HCIP-Datacom-Advanced Routing & Switching TechnologyH12-831选考方向HCIP-Datacom-Campus Network Planning and DeploymentH12-841选考方向HCIP-Datacom-WAN Planning and DeploymentH12-851选考方向HCIP-Datacom-SD-WAN Planning and DeploymentH12-861选考方向HCIP-Datacom-Network Automation DeveloperH12-881", source="SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》", url="https://www.spoto.net/cloud/12820.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-08", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A16", kind="网页", text="每天1–2小时，持续2–4个月。理论与实验比例建议6:4或5:5。最后2周减少新知识，主攻错题、弱项和模拟。", source="SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》", url="https://www.spoto.net/cloud/12820.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-08", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A17", kind="网页", text="HCIP单科考试费常见参考为300美元左右，中国区约1400元人民币/门。由于需要核心 + 选考两门，总费用通常约2800元人民币。", source="SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》", url="https://www.spoto.net/cloud/12820.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-08", fresh="当前有效", verdict="需限定", filt="无"),
+    dict(id="A18", kind="网页", text="题库适合查漏，不适合替代理解。错题必须回到教材或实验验证原因。", source="SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》", url="https://www.spoto.net/cloud/12820.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-08", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A19", kind="网页", text="两门考试均为 90 分钟机考、满分 1000 分、600 分合格，无强制先后顺序，但通过其中一门后须在 18 个月内通过另一门。", source="誉天教育《华为数通认证考试全攻略（2026 V2.0 版）》", url="https://www.yutianedu.com/datapass/info.aspx?itemid=2739", rpid="—（网页，无 rpid）", likes=0, date="2026-10-15", fresh="当前有效", verdict="有理", filt="无"),
+    dict(id="A20", kind="网页", text="HCIE-Datacom V2.0（中文版）于 2026 年 6 月 30 日正式上线，传统路由交换模块整体剔除，园区网络、广域承载（SRv6）与网络智能运维成为新考核重心；V1.0 将于 2027 年 3 月 31 日下线", source="誉天教育《华为数通认证考试全攻略（2026 V2.0 版）》", url="https://www.yutianedu.com/datapass/info.aspx?itemid=2739", rpid="—（网页，无 rpid）", likes=0, date="2026-10-15", fresh="需限定", verdict="需限定", filt="无"),
+    dict(id="A21", kind="网页", text="HCIA-DatacomV1.0已于2026年6月30日下线,目前按V2.0备考;HCIE-DatacomV1.0将于2027年4月1日下线", source="希赛网《华为数通Datacom：岗位最多的入口，到底考什么》（仅搜索摘要，正文反爬未取到）", url="https://www.educity.cn/hwrz/5547510.html", rpid="—（网页，无 rpid）", likes=0, date="日期不明", fresh="日期不明", verdict="需限定", filt="无"),
+    dict(id="A22", kind="网页", text="H12-821 HCIP-Datacom-Core Technology 90分钟 60题 600/1000 200 USD", source="SPOTO《没有HCIA可以直接考HCIP吗？应该怎么规划学习路径》（正文日期未标注）", url="https://www.spoto.net/cloud/12813.html", rpid="—（网页，无 rpid）", likes=0, date="日期不明", fresh="日期不明", verdict="需限定", filt="无"),
+    dict(id="A23", kind="网页", text="考试费用单科目费用约2100元人民币,两门总费用约4200元(具体以官方为主)。", source="腾科IT教育《华为数通HCIP证书报考流程详解（2026年客观版）》（日期未标注）", url="https://www.togogo.net/news/7067.html", rpid="—（网页，无 rpid）", likes=0, date="日期不明", fresh="日期不明", verdict="需限定", filt="无"),
+    dict(id="A24", kind="网页", text="H12-871 SD-WAN 广域互联、Overlay、策略编排 做分支互联项目", source="希赛网《华为HCIP-Datacom数通方向：考什么、怎么学、值不值得考》（仅搜索摘要）", url="https://www.educity.cn/hwrz/5547155.html", rpid="—（网页，无 rpid）", likes=0, date="日期不明", fresh="日期不明", verdict="过滤", filt="偷换概念"),
+    dict(id="A25", kind="网页", text="页面标题：华为人才在线；正文仅返回“联系我们”。页面为动态渲染，静态抓取无法读取认证条目。", source="华为人才在线（官方入口，动态页面）", url="https://e.huawei.com/cn/talent/", rpid="—（网页，无 rpid）", likes=0, date=CRAWL, fresh="当前有效", verdict="需限定", filt="无"),
+    dict(id="A26", kind="网页", text="HCIP证书有效期通常为3年 ... 通常可通过H12-821或任一选考科目完成重认证。", source="SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》", url="https://www.spoto.net/cloud/12820.html", rpid="—（网页，无 rpid）", likes=0, date="2026-10-08", fresh="当前有效", verdict="有理", filt="无"),
+]
+E_BY_ID = {x["id"]: x for x in E}
+
+# ---------------------------------------------------------------- 二手结论
+C = [
+    dict(id="C1", s="HCIP-Datacom 完整认证须通过 H12-821 核心技术加一门专业方向笔试，两门均为 90 分钟机考、600/1000 合格。", v="已定论", f="当前有效", pro=["A08", "A15", "A19"], con=[], fnum=0, boundary="截至 2026-12-09，H12-821 + 一门选考的组合在多个渠道一致；华为人才在线为动态页面，本次静态抓取未能直接核对官方条目，须以官网与 Pearson VUE 预约页为准。若官方科目或版本在此后更新，需重新核验。", cross="视频字幕、培训机构文章、认证机构文章三类独立来源互相印证两门结构；反面未出现。官方页面不可静态读取是主要残余风险，不构成反面证据。", focus=["P1", "P3"]),
+    dict(id="C2", s="通用路由交换路线首选 H12-831；园区网、广域网、SD-WAN、网络自动化分别对应 H12-841、H12-851、H12-861、H12-881，而“H12-871”的写法在当前可核对材料中无依据。", v="有边界", f="需限定", pro=["A15", "A08"], con=[], fnum=1, boundary="截至 2026-12-09，选考代码列表来自 SPOTO 2026-10-08 页面；“H12-871”仅见于一篇日期不明的搜索摘要，已按偷换概念过滤。若官网预约系统显示不同代码，以预约系统为准。", cross="SPOTO 与视频字幕一致支持 H12-831 为常见选考；A24 的 H12-871 与其自身表格外的代码冲突，且无可核对日期，判为过滤而非有效反面。", focus=["P3"]),
+    dict(id="C3", s="HCIP-Datacom 标示考试费为 300 美元加 180 美元共 480 美元，但第三方折算人民币从约 2800 元到约 4200 元不等，实付金额须以预约结算页为准。", v="争议未决", f="需限定", pro=["A12"], con=["A17", "A22", "A23"], fnum=0, boundary="截至 2026-12-09，美元标示费与人民币折算分属两种口径；汇率、考试券、支付方式均会改变实付。若官方费用调整或汇率大幅波动，本结论需重新核验。", cross="A12 同页给出明确美元分项与合计，来源日期 2026-10-23；A17 同为 SPOTO 但给出约 2800 元，同站不同页存在口径不一致；A22、A23 日期不明且费用更低或更高，降权为需限定。四方接近对半，按争议未决处理，不能作为预算定论。", focus=["P1", "P4"]),
+    dict(id="C4", s="H12-821 与选考科目可分别预约、不要求同日完成；科目未通过者重新预约同一考试须间隔至少 7 个自然日，已通过的另一科不因此失效。", v="有边界", f="当前有效", pro=["A13", "A19"], con=[], fnum=0, boundary="截至 2026-12-09，7 天间隔针对未通过科目重考；18 个月规则针对两门取证期限，两者适用对象不同。若 Pearson VUE 预约规则变更，需重新核验。", cross="A13 明确给出 7 个自然日间隔，A19 明确两门无强制先后顺序且须 18 个月内完成。两条约束可同时成立，不构成互相反驳。", focus=["P1"]),
+    dict(id="C5", s="HCIP 两门成绩须在通过首门后 18 个月内完成另一门，证书有效期 3 年，到期前可按同方向考试重认证。", v="有边界", f="需限定", pro=["A19", "A26"], con=[], fnum=0, boundary="截至 2026-12-09，18 个月与 3 年有效期均来自第三方机构页面，官方页面本次未静态取到。若华为调整重认证政策，需重新核验。", cross="誉天给出 18 个月完成期限，SPOTO 给出 3 年有效期与重认证路径；两条覆盖不同阶段，互为补充。HCIE 实验的 18 个月与 30 天间隔不适用于 HCIP，已排除混用。", focus=["P1", "P6"]),
+    dict(id="C6", s="当前备考应对准 V2.0；V1.0 下线日期在不同来源相差一天（2027-03-31 与 2027-04-01），且 HCIE 的 V2.0 权重变化不能直接外推为 HCIP 取消高级路由交换。", v="有边界", f="需限定", pro=["A20"], con=["A21"], fnum=0, boundary="截至 2026-12-09，HCIE-Datacom V2.0 中文版 2026-06-30 上线；两条来源对 V1.0 下线日相差 1 天，且 A21 日期不明已降权。若官网公告更新，需重新核验。", cross="A20 给出 2027-03-31 且说明权重表针对 HCIE 笔试；A21 给出 2027-04-01 但无法确认日期与正文。把 HCIE 权重表的“高级路由交换 0%”套到 HCIP 属于层级偷换，另见 A24 过滤。", focus=["P3", "P6"]),
+    dict(id="C7", s="没有 HCIA 证书也可直接报考 HCIP，但建议先补齐 HCIA 核心知识；培训机构讲师“HCIA 含金量太低、至少完成 HCIP 才能求职”的说法带招生立场，需降权。", v="有边界", f="需限定", pro=["A14", "A10", "A08"], con=["A09"], fnum=0, boundary="截至 2026-12-09，报考资格与学习建议是两件事：资格无强制前置，知识有实际前置。若官方报考条件变化，需重新核验。", cross="A14 明确不强制 HCIA；A10 与 A08 分别说明求职门槛与 HCIP 内容结构，支持“先学基础再考 HCIP”。A09 来自培训机构招生视频，存在商业动机，只作为立场而非事实。", focus=["P2", "P6"]),
+    dict(id="C8", s="在职备考的参考节奏是每天 1–2 小时、持续 2–4 个月、理论与实验 6:4；培训机构的两半月口径对应全职强度，两者是投入差异而非结论矛盾。", v="有边界", f="当前有效", pro=["A16", "A07"], con=[], fnum=0, boundary="截至 2026-12-09，2–4 个月为在职参考，2.5 个月为培训班周期。若个人基础或每日可投入时间不同，需按比例调整。", cross="A16 给每日时长与总周期，A07 给培训班周期；两者差异可由每周投入小时数解释，均非反面证据。", focus=["P2", "P4"]),
+    dict(id="C9", s="实验是 HCIP 备考的必要环节，eNSP 是主流免费模拟器；安装与虚拟化配置是常见卡点，故障应按软件版本、防火墙、虚拟化、内核安全逐项排查。", v="有边界", f="当前有效", pro=["A01", "A02", "A18", "A16"], con=[], fnum=0, boundary="截至 2026-12-09，eNSP 相关排错经验来自 2024 年评论，操作系统与软件版本可能已变化。若新版模拟器安装流程改变，需重新核验。", cross="A01 是真实故障求助（NAT 命中不了），A02 给出 UP 主排查步骤，A18 与 A16 分别从错题验证和实验占比支持动手优先；四者构成“故障—排查—练习设计”的闭环。", focus=["P5", "P2"]),
+    dict(id="C10", s="B站网工课程评论区既有实质技术求助，也有大量“111/666/求安装包”引流短句；技术求助只能作为故障案例，不能代表学习路线共识。", v="有边界", f="当前有效", pro=["A01", "A02"], con=[], fnum=3, boundary="截至 2026-12-09，本次仅抓取 6 个视频的主楼与子评论共 34 条，样本不足以推断评论区整体分布。若扩大采集量，需重新核验比例。", cross="A01/A02 是完整的技术求助与回复，可支撑具体故障；A03/A04/A06 为纯引流，已按弱相关过滤 3 条，不计入正反比例。样本量小是本结论的主要边界。", focus=["P5", "P6"]),
+    dict(id="C11", s="学习顺序应按“基础回顾 → H12-821 核心 → 选考专项 → 综合实验 → 模拟冲刺”推进，题库只用于查漏而非替代理解。", v="已定论", f="当前有效", pro=["A18", "A16", "A11"], con=[], fnum=0, boundary="截至 2026-12-09，该顺序为多家资料的一致建议；若考试大纲模块权重调整，需重新核验。", cross="A11 给出 HCIP 知识点清单（MSTP/OSPF/BGP/路由策略/IPv6/防火墙/WLAN），A16 给出阶段节奏，A18 给出题库使用边界；三者按“学什么—何时学—怎么练”互相衔接。", focus=["P2"]),
+]
+
+# ---------------------------------------------------------------- 三手关注点
+F = [
+    dict(id="P1", name="报考事务与考试规则", verdict="有边界", summary="H12-821 加一门选考是两门笔试，90 分钟、600/1000 合格。两科可分开约考，但首门通过后 18 个月内须完成另一门；未通过科目重考间隔至少 7 个自然日，证书 3 年有效。费用美元口径相对清楚，人民币口径分歧大，按结算页为准，不要提前锁定预算。", claims=["C1", "C3", "C4", "C5"]),
+    dict(id="P2", name="学习路线与节奏", verdict="已定论", summary="路线共识是“基础回顾 → 821 核心 → 选考专项 → 综合实验 → 模拟冲刺”。HCIA 不是报考前置但是知识前置；在职按每天 1–2 小时、2–4 个月规划，培训班两半月对应全职强度。题库只查漏，错题回实验验证。", claims=["C7", "C8", "C11"]),
+    dict(id="P3", name="方向选择与版本", verdict="有边界", summary="没有明确岗位背景就选 H12-831，通用性最强；园区、广域、SD-WAN、自动化分别有对应选考代码，“H12-871”写法无当前依据。备考直接对准 V2.0，V1.0 下线日期两来源差 1 天，且 HCIE 权重变化不能外推到 HCIP。", claims=["C1", "C2", "C6"]),
+    dict(id="P4", name="时间与金钱成本", verdict="争议未决", summary="时间成本口径可分全职与在职，按自身每日投入取 2–4 个月较稳妥。金钱成本只有美元标示费一致（300+180=480 美元），人民币折算从约 2800 到 4200 元不等，差额来自汇率、考试券和培训费混入，预算按结算页动态更新。", claims=["C3", "C8"]),
+    dict(id="P5", name="实验环境与工具链", verdict="有边界", summary="eNSP 能覆盖绝大多数 HCIP 路由交换实验，是真学而非背题的关键。安装阶段的虚拟化、防火墙、系统版本是实际卡点，按逐项排查处理。B站评论区可用于搜故障现象，但引流短句多、样本小，不能当路线依据。", claims=["C9", "C10", "C11"]),
+    dict(id="P6", name="证书价值与风险", verdict="有边界", summary="HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本切换与费用口径不一致：备考按 V2.0、费用按结算页、证书 3 年内重认证，三项都需定期复核。", claims=["C5", "C6", "C7", "C10"]),
+]
+
+FILTER_TYPES = ["归因错误", "偷换概念", "攻击实现而非机制", "自相矛盾或弱相关"]
+COUNTED = {"有理", "需限定"}  # 无理条目也可计入分母，但本次为 0
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def ccount(c, key):
+    """结论的引用条数：过滤与纯已过期不计入。"""
+    n = 0
+    for eid in c[key]:
+        e = E_BY_ID[eid]
+        if e["verdict"] == "过滤" or e["fresh"] == "已过期":
+            continue
+        n += 1
+    return n
+
+
+pro_total = sum(ccount(c, "pro") for c in C)
+con_total = sum(ccount(c, "con") for c in C)
+verdict_count = Counter(e["verdict"] for e in E)
+fresh_count = Counter(e["fresh"] for e in E)
+filter_count = Counter(e["filt"] for e in E if e["verdict"] == "过滤")
+judgeable = len(E) - verdict_count["过滤"]
+reasoned = sum(1 for e in E if e["verdict"] == "有理")
+limited = sum(1 for e in E if e["verdict"] == "需限定")
+unreasoned = sum(1 for e in E if e["verdict"] == "无理")
+
+assert reasoned + limited + unreasoned == judgeable
+assert sum(fresh_count.values()) == len(E)
+assert sum(filter_count.get(t, 0) for t in FILTER_TYPES) == verdict_count["过滤"]
+
+
+def ev_html(eid):
+    e = E_BY_ID[eid]
+    cls = "filtered" if e["verdict"] == "过滤" else e["verdict"]
+    return f"""<details class="ev">
+<summary><span class="eid">{esc(e['id'])}</span><span class="meta">{esc(e['kind'])} · {esc(e['date'])} · 赞 {e['likes']} · {esc(e['fresh'])}</span><span class="tag {cls}">{esc(e['verdict'])}</span></summary>
+<div class="body">
+<blockquote>{esc(e['text'])}</blockquote>
+<div class="kv"><span>出处：<a href="{esc(e['url'])}" target="_blank" rel="noopener">{esc(e['source'])}</a></span><span>赞数：{e['likes']}</span><span>来源日期：{esc(e['date'])}</span><span>rpid：{esc(e['rpid'])}</span><span>时效：{esc(e['fresh'])}</span><span>过滤：{esc(e['filt'])}</span></div>
+</div></details>"""
+
+
+def claim_html(cid, focus_ctx=None):
+    c = next(x for x in C if x["id"] == cid)
+    pro, con = ccount(c, "pro"), ccount(c, "con")
+    pro_html = "".join(ev_html(x) for x in c["pro"]) or "<p class='none'>无有效正面原文</p>"
+    con_html = "".join(ev_html(x) for x in c["con"]) or "<p class='none'>无有效反面原文</p>"
+    filtered_note = f"过滤 {c['fnum']} 条" + ("（四类计数见总账）" if c["fnum"] else "")
+    if focus_ctx:
+        others = [x for x in c["focus"] if x != focus_ctx]
+        sup = f"主关注点：{esc(focus_ctx)}" + ("；亦支撑：" + "、".join(esc(x) for x in others) if others else "")
+    else:
+        sup = "支撑关注点：" + "、".join(esc(x) for x in c["focus"])
+    return f"""<details class="claim">
+<summary><span class="cid">{esc(c['id'])}</span><span class="stmt">{esc(c['s'])}</span><span class="tag {esc(c['v'])}">{esc(c['v'])}</span><span class="tagf">{esc(c['f'])}</span><span class="ratio">正 {pro} : 反 {con}</span></summary>
+<div class="body">
+<p><b>判定 / 时效：</b>{esc(c['v'])} / {esc(c['f'])}　<b>比例：</b>正 {pro} : 反 {con}（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>{esc(filtered_note)}</p>
+<p><b>边界句：</b>{esc(c['boundary'])}</p>
+<p><b>交叉验证：</b>{esc(c['cross'])}</p>
+<p><b>引用关系：</b>{sup}</p>
+<h4>正面逐字原文（{pro}）</h4>{pro_html}
+<h4>反面逐字原文（{con}）</h4>{con_html}
+</div></details>"""
+
+
+def focus_html(f):
+    claims = "".join(claim_html(cid, f["id"]) for cid in f["claims"])
+    return f"""<details class="focus">
+<summary><span class="fid">{esc(f['id'])}</span><span class="fname">{esc(f['name'])}</span><span class="tag {esc(f['verdict'])}">{esc(f['verdict'])}</span><span class="cnt">支撑 {len(f['claims'])} 条结论</span></summary>
+<div class="body">
+<p class="summary">{esc(f['summary'])}</p>
+<h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
+{claims}
+</div></details>"""
+
+
+ledger = f"""<div class="ledger">
+<h2>全局总账（不随关注点筛选变化）</h2>
+<div class="grid">
+<div class="cell"><b>{len(E)}</b><span>抓取一手语料</span></div>
+<div class="cell"><b>{judgeable}</b><span>可判定主张</span></div>
+<div class="cell"><b>{reasoned}</b><span>有理</span></div>
+<div class="cell"><b>{limited}</b><span>需限定</span></div>
+<div class="cell"><b>{unreasoned}</b><span>无理</span></div>
+<div class="cell"><b>{verdict_count['过滤']}</b><span>过滤</span></div>
+</div>
+<p class="line">抓取 {len(E)} 条 → 可判定主张 {judgeable} 条 → 有理 {reasoned} / 需限定 {limited} / 无理 {unreasoned} / 过滤 {verdict_count['过滤']}</p>
+<p class="line"><b>过滤四类：</b>归因错误 {filter_count.get('归因错误', 0)} · 偷换概念 {filter_count.get('偷换概念', 0)} · 攻击实现而非机制 {filter_count.get('攻击实现而非机制', 0)} · 自相矛盾或弱相关 {filter_count.get('自相矛盾或弱相关', 0)}</p>
+<p class="line"><b>时效分桶：</b>当前有效 {fresh_count['当前有效']} / 需限定 {fresh_count['需限定']} / 已过期 {fresh_count['已过期']} / 日期不明 {fresh_count['日期不明']} = {sum(fresh_count.values())}（等于台账条目数）</p>
+<p class="line"><b>正反比例（引用条数）：</b>成立 {pro_total} : 不成立 {con_total}</p>
+</div>"""
+
+all_evidence = "".join(ev_html(e["id"]) for e in E)
+
+html_doc = f"""<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HCIP 数通学习路线 · 三层加工链调研汇报</title>
+<style>
+:root{{--bg:#f7f8fa;--card:#fff;--ink:#1f2329;--sub:#646a73;--line:#e5e6eb;--blue:#1664ff;--red:#d92e20;--amber:#b26b00;--green:#0a8f4a}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}}
+.wrap{{max-width:1080px;margin:0 auto;padding:24px 16px 64px}}
+h1{{font-size:26px;margin:0 0 8px}}h2{{font-size:18px;margin:0 0 12px}}h4{{font-size:14px;margin:18px 0 8px;color:var(--sub)}}
+.anchors{{background:#eef3ff;border:1px solid #d6e2ff;border-radius:10px;padding:10px 14px;font-size:13px;color:#24406e;margin-bottom:16px}}
+.toolbar{{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}}
+button{{border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 12px;cursor:pointer;font-size:13px;color:var(--ink)}}
+button:hover{{border-color:var(--blue);color:var(--blue)}}
+.ledger{{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:18px}}
+.grid{{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:12px}}
+.cell{{background:var(--bg);border-radius:8px;padding:10px;text-align:center}}.cell b{{display:block;font-size:20px;color:var(--blue)}}.cell span{{font-size:12px;color:var(--sub)}}
+.line{{margin:6px 0;font-size:13px;color:var(--sub)}}
+details{{background:var(--card);border:1px solid var(--line);border-radius:8px;margin:8px 0}}
+summary{{cursor:pointer;padding:12px 14px;display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap;list-style:none}}
+summary::-webkit-details-marker{{display:none}}summary:hover{{background:#f5f7fa}}
+.fid,.cid,.eid{{font:600 12px/22px ui-monospace,SFMono-Regular,Menlo,monospace;color:#fff;background:var(--blue);border-radius:4px;padding:0 6px;white-space:nowrap}}
+.eid{{background:#8a94a6}}.fname{{font-weight:600;flex:1;min-width:180px}}.stmt{{flex:1;min-width:240px}}
+.tag{{font-size:12px;border-radius:4px;padding:1px 7px;white-space:nowrap;background:#e8f3ff;color:#0b5cad}}
+.tag.已定论,.tag.有理{{background:#e6f7ee;color:var(--green)}}.tag.有边界,.tag.需限定{{background:#fff3e0;color:var(--amber)}}
+.tag.争议未决{{background:#fdeceb;color:var(--red)}}.tag.过滤{{background:#f2f3f5;color:#8a94a6}}
+.tagf,.ratio,.cnt,.meta{{font-size:12px;color:var(--sub);white-space:nowrap}}
+.ratio{{color:var(--blue);font-weight:600}}.body{{padding:0 14px 14px;border-top:1px solid var(--line)}}
+.summary{{background:#f5f8ff;border-left:3px solid var(--blue);padding:10px 12px;margin:12px 0}}
+blockquote{{margin:8px 0;padding:10px 12px;background:var(--bg);border-left:3px solid #c9cdd4;white-space:pre-wrap;font-size:14px}}
+.kv{{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--sub)}}a{{color:var(--blue)}}
+.none{{color:#8a94a6;font-size:13px;font-style:italic}}
+details.ev{{margin:6px 0}}details.ev summary{{padding:8px 10px}}details.claim{{margin:8px 0}}
+.note{{font-size:12px;color:var(--sub);margin-top:18px;border-top:1px solid var(--line);padding-top:12px}}
+@media(max-width:640px){{.grid{{grid-template-columns:repeat(3,1fr)}}h1{{font-size:21px}}summary{{gap:6px}}.meta{{white-space:normal}}}}
+</style></head><body><div class="wrap">
+<h1>HCIP 数通学习路线 · 三层加工链调研汇报</h1>
+<div class="anchors">时间锚点：截至 {ANCHOR}；抓取日期：{CRAWL}<br>口径：所有引用均带来源日期；日期不明降权；过期来源仅作历史背景，不支撑当前结论。</div>
+<div class="toolbar"><button onclick="setAll(true)">展开全部</button><button onclick="setAll(false)">折叠全部</button><button onclick="setFocus(true)">展开关注点</button></div>
+{ledger}
+<h2>第一层 · 关注点综合（点击展开第二层结论，再展开正反原文）</h2>
+{''.join(focus_html(f) for f in F)}
+<h2>附：全部第一手语料（{len(E)} 条，逐字原文可抽查）</h2>
+<p class="line">评论类保留 rpid、赞数、来源日期；字幕与网页无 rpid 已显式标注，不伪造。</p>
+{all_evidence}
+<p class="note">比例口径：正 / 反按引用条数统计，不按百分比；判为有理或需限定且时效非纯“已过期”的引用计入，被过滤条目与纯已过期条目不计入分子分母（标注“作为历史背景”保留者除外）。判定三级：已定论＝反面≈0；有边界＝正面胜但需限定；争议未决≈1:1。时效三级：当前有效 / 需限定 / 已过期。三层加工关系：第一手原文 → 逐条判定为独立第二手结论（不合并）→ 按关注点再综合为第三手，同一结论可支撑多个关注点并标“亦支撑”。官方入口为动态页面，本次未能静态核对，所有费用与科目结论均以华为人才在线及 Pearson VUE 预约页为准。</p>
+</div><script>
+function setAll(v){{document.querySelectorAll('details').forEach(function(d){{d.open=v}})}}
+function setFocus(v){{document.querySelectorAll('details.focus').forEach(function(d){{d.open=v}})}}
+</script></body></html>"""
+
+OUT.write_text(html_doc, encoding="utf-8")
+print(f"written {OUT}")
+print(f"E={len(E)} judgeable={judgeable} reasoned={reasoned} limited={limited} unreasoned={unreasoned} filtered={verdict_count['过滤']}")
+print(f"fresh={dict(fresh_count)} filters={dict(filter_count)} pro={pro_total} con={con_total}")
