@@ -12,8 +12,8 @@
 
 ## 语料规模（2026-12-09）
 
-- 视频：12 个；采集评论：57 条（含子评论）；报告内一手语料：36 条
-- 独立二手结论：13 条；互斥关注点：6 个；引用正反比：29 : 6
+- 视频：12 个；采集评论 57 条（含子评论）、弹幕 65 条（其中 56 条集中在单个视频，9 个视频无弹幕）
+- 报告内一手语料：48 条；独立二手结论：14 条；互斥关注点：6 个；引用正反比：35 : 6
 
 ## 目录
 
@@ -22,14 +22,17 @@
 | `docs/HCIP数通学习路线-三层调研汇报.html` | 单文件交互式调研汇报，双击可开，默认折叠、逐层溯源 |
 | `docs/learning-roadmap.md` | 可执行学习路线、资源与实验清单 |
 | `data/bili_comments.json` | B 站一手评论语料（含 rpid、赞数、来源日期） |
+| `data/bili_danmaku.json` | B 站一手弹幕语料（含 dmid、视频内时间、发送日期） |
 | `scripts/fetch_bili_comments.py` | 重新采集 B 站评论 |
+| `scripts/fetch_bili_danmaku.py` | 重新采集 B 站弹幕 |
 | `scripts/build_report.py` | 重新生成 HTML 汇报，自动核算全局总账 |
 | `notes/` | 学习笔记 |
 
 ## 更新流程
 
 ```bash
-python3 scripts/fetch_bili_comments.py   # 刷新一手语料
+python3 scripts/fetch_bili_comments.py   # 刷新评论语料
+python3 scripts/fetch_bili_danmaku.py    # 刷新弹幕语料
 python3 scripts/build_report.py          # 重新生成汇报（总账自动重算）
 ```
 

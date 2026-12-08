@@ -54,6 +54,18 @@ E = [
     dict(id="A34", kind="评论", text="视频配置网络工程师物料已打包 / 三联+留言掉落~（关注UP快速获取）[给心心][给心心][给心心]", source="B站视频《2026年成功拿下HCIP！00后在职2个月速通HCIP》", url="https://www.bilibili.com/video/BV1eWQtBwEHv/", rpid="298745398800", likes=1, date="2026-04-13", fresh="当前有效", verdict="过滤", filt="自相矛盾或弱相关"),
     dict(id="A35", kind="评论", text="搞个大的兄弟们！全部课程笔记+课程大纲+实验手册+思科华为双厂模拟器安装包+NA/IP题库+TCP/IP电子书+实战全集课程，全部无门槛免费下载，把工资卷上去！把培训费卷到零！ / 下载方式①：+VX：Tigerlab77", source="B站视频《【共398集】网络工程师基础入门到就业必学教程》", url="https://www.bilibili.com/video/BV1Wo4y1W7BG/", rpid="158487198800", likes=2, date="2023-03-30", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
     dict(id="A36", kind="评论", text="这个知识真的很有用。", source="B站视频《(建议1.25倍速)华为HCIA/HCIP认证考试一句话说明》", url="https://www.bilibili.com/video/BV1xN4y1b7zU/", rpid="199584510608", likes=1, date="2023-12-21", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A37", kind="弹幕", text="是考华为的好，还是思科的好？", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745703124986624", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A38", kind="弹幕", text="ie难考吗", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745697873718016", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A39", kind="弹幕", text="工资挺高的啊", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745697060023040", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A40", kind="弹幕", text="笔试难吗", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745692916050688", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A41", kind="弹幕", text="学到了，刚好不是很了解这个，讲的很清楚", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745684611328768", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A42", kind="弹幕", text="数通方向吗", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745681843088128", likes=0, date="2024-03-29", fresh="需限定", verdict="有理", filt="无"),
+    dict(id="A43", kind="弹幕", text="大学生", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745751434980096", likes=0, date="2024-04-16", fresh="需限定", verdict="需限定", filt="无"),
+    dict(id="A44", kind="弹幕", text="社会人", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745752483556096", likes=0, date="2024-04-29", fresh="需限定", verdict="需限定", filt="无"),
+    dict(id="A45", kind="弹幕", text="考试不难", source="B站弹幕《华为hcip自学可以过吗？听一听过来人的经验》", url="https://www.bilibili.com/video/BV1RyKQ6RE8D/", rpid="dmid:2145185787950643712", likes=0, date="2026-06-30", fresh="当前有效", verdict="需限定", filt="无"),
+    dict(id="A46", kind="弹幕", text="三连求资料", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745707327679232", likes=0, date="2024-03-29", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A47", kind="弹幕", text="\"网工学习路线图\"+\"ENSP安装包\"等资料评论区获取！", source="B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》", url="https://www.bilibili.com/video/BV1Vf421f7UR/", rpid="dmid:1876745702512618240", likes=0, date="2024-03-29", fresh="已过期", verdict="过滤", filt="自相矛盾或弱相关"),
+    dict(id="A48", kind="弹幕", text="这是我能看的嘛？！", source="B站弹幕《【2026最新】从零开始手把手教你学网络工程师》", url="https://www.bilibili.com/video/BV1E4uR61EqM/", rpid="dmid:2174849419588662784", likes=0, date="2026-08-10", fresh="当前有效", verdict="需限定", filt="无"),
 ]
 E_BY_ID = {x["id"]: x for x in E}
 
@@ -72,16 +84,17 @@ C = [
     dict(id="C11", s="学习顺序应按“基础回顾 → H12-821 核心 → 选考专项 → 综合实验 → 模拟冲刺”推进，题库只用于查漏而非替代理解。", v="已定论", f="当前有效", pro=["A18", "A16", "A11"], con=[], fnum=0, boundary="截至 2026-12-09，该顺序为多家资料的一致建议；若考试大纲模块权重调整，需重新核验。", cross="A11 给出 HCIP 知识点清单（MSTP/OSPF/BGP/路由策略/IPv6/防火墙/WLAN），A16 给出阶段节奏，A18 给出题库使用边界；三者按“学什么—何时学—怎么练”互相衔接。", focus=["P2"]),
     dict(id="C12", s="题库工具已提供章节练习、模拟试卷、考试/练习模式与错题整理，可作为练习载体；但“练完稳了”的宣传与“题库只查漏、不替代理解”的原则冲突，不能据此判断真实掌握程度。", v="有边界", f="需限定", pro=["A29"], con=["A18"], fnum=0, boundary="截至 2026-12-09，题库工具的功能描述来自带引流目的的视频字幕，其“稳过”说法无独立验证；若考试形式或题库命中情况变化，需重新核验。", cross="A29 展示工具有每日一练、章节练习、60 题模拟卷与练习模式看解析，适合做阶段检验；A18 明确题库只用于查漏、错题要回教材或实验验证。两者边界条件是：工具能覆盖题型与解析，但不能覆盖排障能力。", focus=["P2", "P5"]),
     dict(id="C13", s="VUE 考场自 2025 年初起只需携带有效期内的身份证原件，此前要求两个证件，其他规则基本不变。", v="有边界", f="需限定", pro=["A30"], con=[], fnum=0, boundary="截至 2026-12-09，该规则来自 2025-01-26 的评论转述，非官方公告原文；考前须以预约确认信与考点当前要求为准。", cross="A30 明确对比新旧证件要求并给出时间点，属于一手考场反馈；未见官方页面静态可核对文本，故按需限定处理，不作为报名材料清单的唯一依据。", focus=["P1"]),
+    dict(id="C14", s="弹幕里的高频疑问集中在“华为还是思科”“IE/笔试难不难”“工资高不高”“是不是数通方向”，自称“大学生”与“社会人”的短弹幕数量接近；但样本高度集中在单个视频，不足以推断受众整体。", v="有边界", f="需限定", pro=["A37", "A38", "A39", "A40", "A41", "A42"], con=[], fnum=2, boundary="截至 2026-12-09，12 个视频共抓到 65 条弹幕，其中 56 条集中在单个视频，9 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。", cross="A37 比较华为与思科，A38/A40 关注难度，A39 关注薪资，A42 确认方向，A41 认可讲解清晰度；A43/A44 的身份自称接近 1:1。A46/A47 为引流弹幕已过滤。主要边界是样本偏差而非结论冲突。", focus=["P3", "P4", "P6"]),
 ]
 
 # ---------------------------------------------------------------- 三手关注点
 F = [
     dict(id="P1", name="报考事务与考试规则", verdict="有边界", summary="H12-821 加一门选考是两门笔试，90 分钟、600/1000 合格。两科可分开约考，但首门通过后 18 个月内须完成另一门；未通过科目重考间隔至少 7 个自然日，证书 3 年有效。考场证件要求据考生反馈已简化为有效期内身份证原件，但须以预约信为准。费用美元口径相对清楚，人民币口径分歧大，按结算页为准。", claims=["C1", "C3", "C4", "C5", "C13"]),
     dict(id="P2", name="学习路线与节奏", verdict="已定论", summary="路线共识是“基础回顾 → 821 核心 → 选考专项 → 综合实验 → 模拟冲刺”。HCIA 不是报考前置但是知识前置；在职按每天 1–2 小时、2–4 个月规划，培训班两半月对应全职强度，也有在职 2 个月的个案（降权）。题库工具可做章节与模拟练习，但只查漏、不替代理解。", claims=["C7", "C8", "C11", "C12"]),
-    dict(id="P3", name="方向选择与版本", verdict="有边界", summary="没有明确岗位背景就选 H12-831，通用性最强；园区、广域、SD-WAN、自动化分别有对应选考代码，“H12-871”写法无当前依据。备考直接对准 V2.0，V1.0 下线日期两来源差 1 天，且 HCIE 权重变化不能外推到 HCIP。", claims=["C1", "C2", "C6"]),
-    dict(id="P4", name="时间与金钱成本", verdict="争议未决", summary="时间成本口径可分全职与在职，按自身每日投入取 2–4 个月较稳妥。金钱成本只有美元标示费一致（300+180=480 美元），人民币折算从约 2800 到 4200 元不等，差额来自汇率、考试券和培训费混入，预算按结算页动态更新。", claims=["C3", "C8"]),
+    dict(id="P3", name="方向选择与版本", verdict="有边界", summary="没有明确岗位背景就选 H12-831，通用性最强；园区、广域、SD-WAN、自动化分别有对应选考代码，“H12-871”写法无当前依据。备考直接对准 V2.0，V1.0 下线日期两来源差 1 天，且 HCIE 权重变化不能外推到 HCIP。弹幕里“华为还是思科”“是不是数通方向”是常见提问，但样本高度集中。", claims=["C1", "C2", "C6", "C14"]),
+    dict(id="P4", name="时间与金钱成本", verdict="争议未决", summary="时间成本口径可分全职与在职，按自身每日投入取 2–4 个月较稳妥。金钱成本只有美元标示费一致（300+180=480 美元），人民币折算从约 2800 到 4200 元不等，差额来自汇率、考试券和培训费混入，预算按结算页动态更新。弹幕里“工资挺高的啊”反映薪资预期，但无薪酬数据支撑。", claims=["C3", "C8", "C14"]),
     dict(id="P5", name="实验环境与工具链", verdict="有边界", summary="eNSP 能覆盖绝大多数 HCIP 路由交换实验，是真学而非背题的关键；“理论懂但故障不会排”是普遍痛点。安装阶段的虚拟化、防火墙、系统版本是实际卡点，按逐项排查处理。题库工具可做练习载体，但不能替代排障训练；B站评论区引流短句多，不能当路线依据。", claims=["C9", "C10", "C11", "C12"]),
-    dict(id="P6", name="证书价值与风险", verdict="有边界", summary="HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本切换与费用口径不一致：备考按 V2.0、费用按结算页、证书 3 年内重认证，三项都需定期复核。", claims=["C5", "C6", "C7", "C10"]),
+    dict(id="P6", name="证书价值与风险", verdict="有边界", summary="HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本切换与费用口径不一致：备考按 V2.0、费用按结算页、证书 3 年内重认证，三项都需定期复核。弹幕对“难不难、工资高不高”的关注只能反映预期，不能当薪酬证据。", claims=["C5", "C6", "C7", "C10", "C14"]),
 ]
 
 FILTER_TYPES = ["归因错误", "偷换概念", "攻击实现而非机制", "自相矛盾或弱相关"]
@@ -121,11 +134,13 @@ assert sum(filter_count.get(t, 0) for t in FILTER_TYPES) == verdict_count["过�
 def ev_html(eid):
     e = E_BY_ID[eid]
     cls = "filtered" if e["verdict"] == "过滤" else e["verdict"]
+    rid_label = "弹幕ID(dmid)" if e["kind"] == "弹幕" else "rpid"
+    rid_val = e["rpid"].replace("dmid:", "") if e["kind"] == "弹幕" else e["rpid"]
     return f"""<details class="ev">
 <summary><span class="eid">{esc(e['id'])}</span><span class="meta">{esc(e['kind'])} · {esc(e['date'])} · 赞 {e['likes']} · {esc(e['fresh'])}</span><span class="tag {cls}">{esc(e['verdict'])}</span></summary>
 <div class="body">
 <blockquote>{esc(e['text'])}</blockquote>
-<div class="kv"><span>出处：<a href="{esc(e['url'])}" target="_blank" rel="noopener">{esc(e['source'])}</a></span><span>赞数：{e['likes']}</span><span>来源日期：{esc(e['date'])}</span><span>rpid：{esc(e['rpid'])}</span><span>时效：{esc(e['fresh'])}</span><span>过滤：{esc(e['filt'])}</span></div>
+<div class="kv"><span>出处：<a href="{esc(e['url'])}" target="_blank" rel="noopener">{esc(e['source'])}</a></span><span>赞数：{e['likes']}</span><span>来源日期：{esc(e['date'])}</span><span>{rid_label}：{esc(rid_val)}</span><span>时效：{esc(e['fresh'])}</span><span>过滤：{esc(e['filt'])}</span></div>
 </div></details>"""
 
 
@@ -222,7 +237,7 @@ details.ev{{margin:6px 0}}details.ev summary{{padding:8px 10px}}details.claim{{m
 <h2>第一层 · 关注点综合（点击展开第二层结论，再展开正反原文）</h2>
 {''.join(focus_html(f) for f in F)}
 <h2>附：全部第一手语料（{len(E)} 条，逐字原文可抽查）</h2>
-<p class="line">评论类保留 rpid、赞数、来源日期；字幕与网页无 rpid 已显式标注，不伪造。</p>
+<p class="line">评论保留 rpid；弹幕保留 dmid 与视频内出现时间；字幕与网页无 rpid/dmid 已显式标注，不伪造。弹幕赞数由抽样接口补采，全量 XML 接口不返回赞数。</p>
 {all_evidence}
 <p class="note">比例口径：正 / 反按引用条数统计，不按百分比；判为有理或需限定且时效非纯“已过期”的引用计入，被过滤条目与纯已过期条目不计入分子分母（标注“作为历史背景”保留者除外）。判定三级：已定论＝反面≈0；有边界＝正面胜但需限定；争议未决≈1:1。时效三级：当前有效 / 需限定 / 已过期。三层加工关系：第一手原文 → 逐条判定为独立第二手结论（不合并）→ 按关注点再综合为第三手，同一结论可支撑多个关注点并标“亦支撑”。官方入口为动态页面，本次未能静态核对，所有费用与科目结论均以华为人才在线及 Pearson VUE 预约页为准。</p>
 </div><script>
