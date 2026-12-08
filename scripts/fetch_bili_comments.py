@@ -21,6 +21,12 @@ BVIDS = [
     "BV1eTh76nECH",  # 2026 新版 HCIA/HCIP 核心
     "BV1jCdcBME6C",  # eNSP 安装教程
     "BV1qFp36HEHB",  # 华为 Datacom 数通认证教程
+    "BV1Wo4y1W7BG",  # 398 集 HCIA/HCIP/HCIE 系统课
+    "BV1eWQtBwEHv",  # 00 后在职 2 个月速通 HCIP 经验
+    "BV1RyKQ6RE8D",  #  HCIP 自学可以过吗 / 过来人经验
+    "BV1TMHQ6LEFT",  #  HCIP 过了但题库几乎一样（争议）
+    "BV1xN4y1b7zU",  #  HCIA/HCIP 考试一句话说明
+    "BV1TEgk64EMN",  # 备考 Datacom 完整考试流程梳理
 ]
 
 HEADERS = {
