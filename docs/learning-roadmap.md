@@ -34,7 +34,27 @@
 | 自动化 | Python 基础、NETCONF、YANG、RESTful、Ansible |
 | 新场景 | WLAN、数据中心网络、VXLAN 基础 |
 
-实验环境：eNSP（免费）或华为云实验环境。安装卡点按「软件版本 → 防火墙 → 虚拟化 → 内核安全」逐项排查。
+实验环境：eNSP（Windows）或华为云实验环境。安装卡点按「软件版本 → 防火墙 → 虚拟化 → 内核安全」逐项排查。
+
+### Mac 用户注意（截至 2026-12-09）
+
+华为没有官方 macOS 原生版模拟器。
+
+| 环境 | Mac 可用性 | 说明 |
+| --- | --- | --- |
+| 旧版 eNSP | 无原生版 | 仅 Windows，依赖 VirtualBox/WinPcap；M 系列芯片不支持 VirtualBox。华为 2019 年停止公开下载，现主要面向渠道伙伴 |
+| eNSP Pro | 无 Mac 安装包 | 本地版为虚机镜像，权限限认证级合作伙伴；云化方式需渠道资格。网传「eNSP Pro .dmg 原生支持 Apple Silicon」与官方权限口径冲突，不采信 |
+| 华为云实验平台 | 浏览器可用 | 最省事；命令/版本贴近现网，多数需购买实验时长 |
+| HCL（华三） | 无原生版 | 官方仅 Windows，Mac 需虚拟机 |
+| GNS3 / EVE-NG | 间接可用 | 需 Docker/UTM 跑 Ubuntu，配置复杂 |
+
+推荐顺序（Mac / Apple Silicon）：
+
+1. 华为云实验平台（浏览器）做 HCIP 高阶实验：BGP 高级属性、组播、QoS、可靠性。
+2. Windows 云电脑（4 核 8G，Server 2016/2019）远程桌面跑 eNSP，做基础拓扑。
+3. Intel Mac 可用 Parallels/VMware Fusion 装 x86 Windows；M 系列不建议在 ARM Windows 里跑 eNSP。
+
+时效边界：版本、下载权限与平台计费以华为官网及所用平台当前说明为准。
 
 ## 3. 选考专项（3–4 周，以 H12-831 为例）
 
