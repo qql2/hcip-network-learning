@@ -21,6 +21,8 @@
 
 ## 2. H12-821 核心（4–8 周）
 
+先理论后实验。理论学习按占比主轴推进（进度见 `../notes/learning-progress.md`）：OSPF 16% → BGP 17% → 路由和流量控制 10% → 其余。已完成课次：第 1 课 OSPF（`../notes/lesson-01-ospf.md`，含自测题）。
+
 按大纲分块推进（完整章节树见 `exam-syllabus-h12-821.md`）：
 
 | 模块 | 重点 |

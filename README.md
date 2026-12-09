@@ -2,6 +2,12 @@
 
 目标：系统学习 HCIP-Datacom，完成备考并取证。学习顺序按「基础回顾 → H12-821 核心 → 选考专项 → 综合实验 → 模拟冲刺」推进。
 
+## 学习进度（2026-12-09 开课）
+
+- 先理论后实验。进度追踪：`notes/learning-progress.md`。
+- 第 1 课 OSPF 核心知识（16%）已完成：`notes/lesson-01-ospf.md`（含 12 道自测题）。
+- 下一课：BGP 核心知识（17%）。
+
 ## 当前结论（时间锚点：2026-12-09）
 
 - 取证结构：`H12-821` 核心技术 + 一门选考（通用路线选 `H12-831`），两门笔试，各 90 分钟，600/1000 合格。
@@ -33,6 +39,8 @@
 | `scripts/fetch_bili_danmaku.py` | 重新采集 B 站弹幕 |
 | `scripts/build_report.py` | 重新生成 HTML 汇报，自动核算全局总账 |
 | `notes/bili-real-question-examples.md` | B站字幕提取的真题讲解示例（少量，用于熟悉题型） |
+| `notes/learning-progress.md` | 8 课学习进度追踪与每课固定动作 |
+| `notes/lesson-01-ospf.md` | 第 1 课 OSPF 核心知识：机制、LSA、计算、特殊区域、自测题 |
 
 ## 更新流程
 
