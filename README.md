@@ -29,7 +29,7 @@
 | `scripts/fetch_bili_comments.py` | 重新采集 B 站评论 |
 | `scripts/fetch_bili_danmaku.py` | 重新采集 B 站弹幕 |
 | `scripts/build_report.py` | 重新生成 HTML 汇报，自动核算全局总账 |
-| `notes/` | 学习笔记 |
+| `notes/bili-real-question-examples.md` | B站字幕提取的真题讲解示例（少量，用于熟悉题型） |
 
 ## 更新流程
 
