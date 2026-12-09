@@ -23,6 +23,7 @@
 | `docs/learning-roadmap.md` | 可执行学习路线、资源与实验清单 |
 | `docs/exam-syllabus-h12-821.md` | H12-821 核心科目 V1.0 大纲全文、占比与核对动作 |
 | `docs/exam-syllabus-h12-831.md` | H12-831 高级路由交换 V1.0 大纲全文、占比与核对动作 |
+| `docs/exam-questions-sources.md` | 历年真题 / 练习题库来源清单，含分级、题量、日期与使用边界 |
 | `data/bili_comments.json` | B 站一手评论语料（含 rpid、赞数、来源日期） |
 | `data/bili_danmaku.json` | B 站一手弹幕语料（含 dmid、视频内时间、发送日期） |
 | `scripts/fetch_bili_comments.py` | 重新采集 B 站评论 |
