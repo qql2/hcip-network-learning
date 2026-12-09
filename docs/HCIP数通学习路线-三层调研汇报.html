@@ -38,17 +38,17 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="ledger">
 <h2>全局总账（不随关注点筛选变化）</h2>
 <div class="grid">
-<div class="cell"><b>48</b><span>抓取一手语料</span></div>
-<div class="cell"><b>37</b><span>可判定主张</span></div>
-<div class="cell"><b>22</b><span>有理</span></div>
+<div class="cell"><b>50</b><span>抓取一手语料</span></div>
+<div class="cell"><b>39</b><span>可判定主张</span></div>
+<div class="cell"><b>24</b><span>有理</span></div>
 <div class="cell"><b>15</b><span>需限定</span></div>
 <div class="cell"><b>0</b><span>无理</span></div>
 <div class="cell"><b>11</b><span>过滤</span></div>
 </div>
-<p class="line">抓取 48 条 → 可判定主张 37 条 → 有理 22 / 需限定 15 / 无理 0 / 过滤 11</p>
+<p class="line">抓取 50 条 → 可判定主张 39 条 → 有理 24 / 需限定 15 / 无理 0 / 过滤 11</p>
 <p class="line"><b>过滤四类：</b>归因错误 0 · 偷换概念 1 · 攻击实现而非机制 0 · 自相矛盾或弱相关 10</p>
-<p class="line"><b>时效分桶：</b>当前有效 21 / 需限定 16 / 已过期 7 / 日期不明 4 = 48（等于台账条目数）</p>
-<p class="line"><b>正反比例（引用条数）：</b>成立 35 : 不成立 6</p>
+<p class="line"><b>时效分桶：</b>当前有效 23 / 需限定 16 / 已过期 7 / 日期不明 4 = 50（等于台账条目数）</p>
+<p class="line"><b>正反比例（引用条数）：</b>成立 36 : 不成立 7</p>
 </div>
 <h2>第一层 · 关注点综合（点击展开第二层结论，再展开正反原文）</h2>
 <details class="focus">
@@ -267,7 +267,7 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 </div></details><details class="focus">
 <summary><span class="fid">P3</span><span class="fname">方向选择与版本</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 4 条结论</span></summary>
 <div class="body">
-<p class="summary">没有明确岗位背景就选 H12-831，通用性最强；园区、广域、SD-WAN、自动化分别有对应选考代码，“H12-871”写法无当前依据。备考直接对准 V2.0，V1.0 下线日期两来源差 1 天，且 HCIE 权重变化不能外推到 HCIP。弹幕里“华为还是思科”“是不是数通方向”是常见提问，但样本高度集中。</p>
+<p class="summary">没有明确岗位背景就选 H12-831，通用性最强；园区、广域、SD-WAN、自动化分别有对应选考代码，“H12-871”写法无当前依据。备考按官网现行 V1.0 大纲（H12-821 / H12-831 均有全文），不要套用 HCIE 的 V2.0 权重表；HCIA/HCIE 换版日期不等于 HCIP 换版。弹幕里“华为还是思科”“是不是数通方向”是常见提问，但样本高度集中。</p>
 <h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
 <details class="claim">
 <summary><span class="cid">C1</span><span class="stmt">HCIP-Datacom 完整认证须通过 H12-821 核心技术加一门专业方向笔试，两门均为 90 分钟机考、600/1000 合格。</span><span class="tag 已定论">已定论</span><span class="tagf">当前有效</span><span class="ratio">正 3 : 反 0</span></summary>
@@ -313,19 +313,29 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details><details class="claim">
-<summary><span class="cid">C6</span><span class="stmt">当前备考应对准 V2.0；V1.0 下线日期在不同来源相差一天（2027-03-31 与 2027-04-01），且 HCIE 的 V2.0 权重变化不能直接外推为 HCIP 取消高级路由交换。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 1 : 反 1</span></summary>
+<summary><span class="cid">C6</span><span class="stmt">HCIP-Datacom 当前可核对的大纲为 V1.0（H12-821 与 H12-831 均标注 V1.0），未找到官方 V2.0 大纲；网传“HCIP V2.0 取消高级路由交换”来自 HCIE 权重表，不能外推到 HCIP。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 2</span></summary>
 <div class="body">
-<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 1 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
-<p><b>边界句：</b>截至 2026-12-09，HCIE-Datacom V2.0 中文版 2026-06-30 上线；两条来源对 V1.0 下线日相差 1 天，且 A21 日期不明已降权。若官网公告更新，需重新核验。</p>
-<p><b>交叉验证：</b>A20 给出 2027-03-31 且说明权重表针对 HCIE 笔试；A21 给出 2027-04-01 但无法确认日期与正文。把 HCIE 权重表的“高级路由交换 0%”套到 HCIP 属于层级偷换，另见 A24 过滤。</p>
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 2 : 反 2（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，两科大纲正文均标注 V1.0，来源为授权培训伙伴页面（2026-04-29），官方 SPA 页面静态不可读，版本仍须浏览器登录核对。HCIA V1.0 已于 2026-06-30 下线、HCIE V1.0 计划 2027-03-31/04-01 下线，两者不等于 HCIP 换版。若官网发布 HCIP V2.0 大纲，本结论立即失效。</p>
+<p><b>交叉验证：</b>A49/A50 逐字给出 H12-821 与 H12-831 的 V1.0 章节与占比；A20 明确权重表针对 HCIE 笔试、下线日 2027-03-31，A21 给 2027-04-01 且日期不明已降权。把 HCIE 的“高级路由交换 0%”套到 HCIP 属层级偷换，与 A50 的 8 个模块直接冲突，故只作反例不计入正面支撑。</p>
 <p><b>引用关系：</b>主关注点：P3；亦支撑：P6</p>
-<h4>正面逐字原文（1）</h4><details class="ev">
+<h4>正面逐字原文（2）</h4><details class="ev">
+<summary><span class="eid">A49</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Core Technology V1.0 考试大纲：H12-821，300USD，90min，600/1000；知识点占比 BGP核心知识17%、OSPF核心知识16%、路由和流量控制10%等13个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/examsyllabus/hcipsexam/3748.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Core Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A50</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Advanced Routing Switching Technology V1.0 考试大纲：H12-831，180USD，90min，600/1000；知识点占比 IPv6路由20%、MPLS技术19%、IGP高级特性17%等8个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/network/tecpopular/3743.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Advanced Routing &amp; Switching Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（2）</h4><details class="ev">
 <summary><span class="eid">A20</span><span class="meta">网页 · 2026-10-15 · 赞 0 · 需限定</span><span class="tag 需限定">需限定</span></summary>
 <div class="body">
 <blockquote>HCIE-Datacom V2.0（中文版）于 2026 年 6 月 30 日正式上线，传统路由交换模块整体剔除，园区网络、广域承载（SRv6）与网络智能运维成为新考核重心；V1.0 将于 2027 年 3 月 31 日下线</blockquote>
 <div class="kv"><span>出处：<a href="https://www.yutianedu.com/datapass/info.aspx?itemid=2739" target="_blank" rel="noopener">誉天教育《华为数通认证考试全攻略（2026 V2.0 版）》</a></span><span>赞数：0</span><span>来源日期：2026-10-15</span><span>rpid：—（网页，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
-</div></details>
-<h4>反面逐字原文（1）</h4><details class="ev">
+</div></details><details class="ev">
 <summary><span class="eid">A21</span><span class="meta">网页 · 日期不明 · 赞 0 · 日期不明</span><span class="tag 需限定">需限定</span></summary>
 <div class="body">
 <blockquote>HCIA-DatacomV1.0已于2026年6月30日下线,目前按V2.0备考;HCIE-DatacomV1.0将于2027年4月1日下线</blockquote>
@@ -574,7 +584,7 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 </div></details><details class="focus">
 <summary><span class="fid">P6</span><span class="fname">证书价值与风险</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 5 条结论</span></summary>
 <div class="body">
-<p class="summary">HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本切换与费用口径不一致：备考按 V2.0、费用按结算页、证书 3 年内重认证，三项都需定期复核。弹幕对“难不难、工资高不高”的关注只能反映预期，不能当薪酬证据。</p>
+<p class="summary">HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本口径混淆与费用口径不一致：HCIP 现行大纲 V1.0、换版消息多来自 HCIE，费用按结算页、证书 3 年内重认证，三项都需定期复核。弹幕对“难不难、工资高不高”的关注只能反映预期，不能当薪酬证据。</p>
 <h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
 <details class="claim">
 <summary><span class="cid">C5</span><span class="stmt">HCIP 两门成绩须在通过首门后 18 个月内完成另一门，证书有效期 3 年，到期前可按同方向考试重认证。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 0</span></summary>
@@ -596,19 +606,29 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details><details class="claim">
-<summary><span class="cid">C6</span><span class="stmt">当前备考应对准 V2.0；V1.0 下线日期在不同来源相差一天（2027-03-31 与 2027-04-01），且 HCIE 的 V2.0 权重变化不能直接外推为 HCIP 取消高级路由交换。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 1 : 反 1</span></summary>
+<summary><span class="cid">C6</span><span class="stmt">HCIP-Datacom 当前可核对的大纲为 V1.0（H12-821 与 H12-831 均标注 V1.0），未找到官方 V2.0 大纲；网传“HCIP V2.0 取消高级路由交换”来自 HCIE 权重表，不能外推到 HCIP。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 2</span></summary>
 <div class="body">
-<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 1 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
-<p><b>边界句：</b>截至 2026-12-09，HCIE-Datacom V2.0 中文版 2026-06-30 上线；两条来源对 V1.0 下线日相差 1 天，且 A21 日期不明已降权。若官网公告更新，需重新核验。</p>
-<p><b>交叉验证：</b>A20 给出 2027-03-31 且说明权重表针对 HCIE 笔试；A21 给出 2027-04-01 但无法确认日期与正文。把 HCIE 权重表的“高级路由交换 0%”套到 HCIP 属于层级偷换，另见 A24 过滤。</p>
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 2 : 反 2（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，两科大纲正文均标注 V1.0，来源为授权培训伙伴页面（2026-04-29），官方 SPA 页面静态不可读，版本仍须浏览器登录核对。HCIA V1.0 已于 2026-06-30 下线、HCIE V1.0 计划 2027-03-31/04-01 下线，两者不等于 HCIP 换版。若官网发布 HCIP V2.0 大纲，本结论立即失效。</p>
+<p><b>交叉验证：</b>A49/A50 逐字给出 H12-821 与 H12-831 的 V1.0 章节与占比；A20 明确权重表针对 HCIE 笔试、下线日 2027-03-31，A21 给 2027-04-01 且日期不明已降权。把 HCIE 的“高级路由交换 0%”套到 HCIP 属层级偷换，与 A50 的 8 个模块直接冲突，故只作反例不计入正面支撑。</p>
 <p><b>引用关系：</b>主关注点：P6；亦支撑：P3</p>
-<h4>正面逐字原文（1）</h4><details class="ev">
+<h4>正面逐字原文（2）</h4><details class="ev">
+<summary><span class="eid">A49</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Core Technology V1.0 考试大纲：H12-821，300USD，90min，600/1000；知识点占比 BGP核心知识17%、OSPF核心知识16%、路由和流量控制10%等13个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/examsyllabus/hcipsexam/3748.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Core Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A50</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Advanced Routing Switching Technology V1.0 考试大纲：H12-831，180USD，90min，600/1000；知识点占比 IPv6路由20%、MPLS技术19%、IGP高级特性17%等8个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/network/tecpopular/3743.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Advanced Routing &amp; Switching Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（2）</h4><details class="ev">
 <summary><span class="eid">A20</span><span class="meta">网页 · 2026-10-15 · 赞 0 · 需限定</span><span class="tag 需限定">需限定</span></summary>
 <div class="body">
 <blockquote>HCIE-Datacom V2.0（中文版）于 2026 年 6 月 30 日正式上线，传统路由交换模块整体剔除，园区网络、广域承载（SRv6）与网络智能运维成为新考核重心；V1.0 将于 2027 年 3 月 31 日下线</blockquote>
 <div class="kv"><span>出处：<a href="https://www.yutianedu.com/datapass/info.aspx?itemid=2739" target="_blank" rel="noopener">誉天教育《华为数通认证考试全攻略（2026 V2.0 版）》</a></span><span>赞数：0</span><span>来源日期：2026-10-15</span><span>rpid：—（网页，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
-</div></details>
-<h4>反面逐字原文（1）</h4><details class="ev">
+</div></details><details class="ev">
 <summary><span class="eid">A21</span><span class="meta">网页 · 日期不明 · 赞 0 · 日期不明</span><span class="tag 需限定">需限定</span></summary>
 <div class="body">
 <blockquote>HCIA-DatacomV1.0已于2026年6月30日下线,目前按V2.0备考;HCIE-DatacomV1.0将于2027年4月1日下线</blockquote>
@@ -703,7 +723,7 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details>
 </div></details>
-<h2>附：全部第一手语料（48 条，逐字原文可抽查）</h2>
+<h2>附：全部第一手语料（50 条，逐字原文可抽查）</h2>
 <p class="line">评论保留 rpid；弹幕保留 dmid 与视频内出现时间；字幕与网页无 rpid/dmid 已显式标注，不伪造。弹幕赞数由抽样接口补采，全量 XML 接口不返回赞数。</p>
 <details class="ev">
 <summary><span class="eid">A01</span><span class="meta">评论 · 2024-04-07 · 赞 4 · 需限定</span><span class="tag 有理">有理</span></summary>
@@ -947,6 +967,16 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="body">
 <blockquote>这是我能看的嘛？！</blockquote>
 <div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1E4uR61EqM/" target="_blank" rel="noopener">B站弹幕《【2026最新】从零开始手把手教你学网络工程师》</a></span><span>赞数：0</span><span>来源日期：2026-08-10</span><span>弹幕ID(dmid)：2174849419588662784</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A49</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Core Technology V1.0 考试大纲：H12-821，300USD，90min，600/1000；知识点占比 BGP核心知识17%、OSPF核心知识16%、路由和流量控制10%等13个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/examsyllabus/hcipsexam/3748.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Core Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A50</span><span class="meta">网页 · 2026-04-29 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>华为认证HCIP-Datacom-Advanced Routing Switching Technology V1.0 考试大纲：H12-831，180USD，90min，600/1000；知识点占比 IPv6路由20%、MPLS技术19%、IGP高级特性17%等8个模块。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/network/tecpopular/3743.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Advanced Routing &amp; Switching Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
 </div></details>
 <p class="note">比例口径：正 / 反按引用条数统计，不按百分比；判为有理或需限定且时效非纯“已过期”的引用计入，被过滤条目与纯已过期条目不计入分子分母（标注“作为历史背景”保留者除外）。判定三级：已定论＝反面≈0；有边界＝正面胜但需限定；争议未决≈1:1。时效三级：当前有效 / 需限定 / 已过期。三层加工关系：第一手原文 → 逐条判定为独立第二手结论（不合并）→ 按关注点再综合为第三手，同一结论可支撑多个关注点并标“亦支撑”。官方入口为动态页面，本次未能静态核对，所有费用与科目结论均以华为人才在线及 Pearson VUE 预约页为准。</p>
 </div><script>
