@@ -14,20 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data" / "bili_comments.json"
 
-BVIDS = [
-    "BV1Vf421f7UR",  # 网工基础入门到进阶 333 集
-    "BV1DfUfY7EEX",  # HCIP+HCIE 学习备考路线
-    "BV1E4uR61EqM",  # 2026 600 集网工入门到精通
-    "BV1eTh76nECH",  # 2026 新版 HCIA/HCIP 核心
-    "BV1jCdcBME6C",  # eNSP 安装教程
-    "BV1qFp36HEHB",  # 华为 Datacom 数通认证教程
-    "BV1Wo4y1W7BG",  # 398 集 HCIA/HCIP/HCIE 系统课
-    "BV1eWQtBwEHv",  # 00 后在职 2 个月速通 HCIP 经验
-    "BV1RyKQ6RE8D",  #  HCIP 自学可以过吗 / 过来人经验
-    "BV1TMHQ6LEFT",  #  HCIP 过了但题库几乎一样（争议）
-    "BV1xN4y1b7zU",  #  HCIA/HCIP 考试一句话说明
-    "BV1TEgk64EMN",  # 备考 Datacom 完整考试流程梳理
-]
+from video_ids import BVIDS  # 34 个视频，评论/弹幕采集共用清单
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36",

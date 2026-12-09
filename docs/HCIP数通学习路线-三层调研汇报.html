@@ -38,17 +38,17 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="ledger">
 <h2>全局总账（不随关注点筛选变化）</h2>
 <div class="grid">
-<div class="cell"><b>50</b><span>抓取一手语料</span></div>
-<div class="cell"><b>39</b><span>可判定主张</span></div>
-<div class="cell"><b>24</b><span>有理</span></div>
-<div class="cell"><b>15</b><span>需限定</span></div>
+<div class="cell"><b>66</b><span>抓取一手语料</span></div>
+<div class="cell"><b>52</b><span>可判定主张</span></div>
+<div class="cell"><b>34</b><span>有理</span></div>
+<div class="cell"><b>18</b><span>需限定</span></div>
 <div class="cell"><b>0</b><span>无理</span></div>
-<div class="cell"><b>11</b><span>过滤</span></div>
+<div class="cell"><b>14</b><span>过滤</span></div>
 </div>
-<p class="line">抓取 50 条 → 可判定主张 39 条 → 有理 24 / 需限定 15 / 无理 0 / 过滤 11</p>
-<p class="line"><b>过滤四类：</b>归因错误 0 · 偷换概念 1 · 攻击实现而非机制 0 · 自相矛盾或弱相关 10</p>
-<p class="line"><b>时效分桶：</b>当前有效 23 / 需限定 16 / 已过期 7 / 日期不明 4 = 50（等于台账条目数）</p>
-<p class="line"><b>正反比例（引用条数）：</b>成立 36 : 不成立 7</p>
+<p class="line">抓取 66 条 → 可判定主张 52 条 → 有理 34 / 需限定 18 / 无理 0 / 过滤 14</p>
+<p class="line"><b>过滤四类：</b>归因错误 0 · 偷换概念 1 · 攻击实现而非机制 0 · 自相矛盾或弱相关 13</p>
+<p class="line"><b>时效分桶：</b>当前有效 29 / 需限定 24 / 已过期 9 / 日期不明 4 = 66（等于台账条目数）</p>
+<p class="line"><b>正反比例（引用条数）：</b>成立 49 : 不成立 9</p>
 </div>
 <h2>第一层 · 关注点综合（点击展开第二层结论，再展开正反原文）</h2>
 <details class="focus">
@@ -163,9 +163,9 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details>
 </div></details><details class="focus">
-<summary><span class="fid">P2</span><span class="fname">学习路线与节奏</span><span class="tag 已定论">已定论</span><span class="cnt">支撑 4 条结论</span></summary>
+<summary><span class="fid">P2</span><span class="fname">学习路线与节奏</span><span class="tag 已定论">已定论</span><span class="cnt">支撑 6 条结论</span></summary>
 <div class="body">
-<p class="summary">路线共识是“基础回顾 → 821 核心 → 选考专项 → 综合实验 → 模拟冲刺”。HCIA 不是报考前置但是知识前置；在职按每天 1–2 小时、2–4 个月规划，培训班两半月对应全职强度，也有在职 2 个月的个案（降权）。题库工具可做章节与模拟练习，但只查漏、不替代理解。</p>
+<p class="summary">路线共识是“基础回顾 → 821 核心 → 选考专项 → 综合实验 → 模拟冲刺”。HCIA 不是报考前置但是知识前置；在职按每天 1–2 小时、2–4 个月规划，培训班两半月对应全职强度，也有在职 2 个月的个案（降权）。技术专题视频字幕与大纲模块一一对应，适合按章节补理论。题库工具可做章节与模拟练习，但题目来源与时效有争议，只查漏、不替代理解。</p>
 <h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
 <details class="claim">
 <summary><span class="cid">C7</span><span class="stmt">没有 HCIA 证书也可直接报考 HCIP，但建议先补齐 HCIA 核心知识；培训机构讲师“HCIA 含金量太低、至少完成 HCIP 才能求职”的说法带招生立场，需降权。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 3 : 反 1</span></summary>
@@ -263,6 +263,79 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <blockquote>题库适合查漏，不适合替代理解。错题必须回到教材或实验验证原因。</blockquote>
 <div class="kv"><span>出处：<a href="https://www.spoto.net/cloud/12820.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》</a></span><span>赞数：0</span><span>来源日期：2026-10-08</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
 </div></details>
+</div></details><details class="claim">
+<summary><span class="cid">C15</span><span class="stmt">技术专题视频的教学方式偏重原理讲述，评论反复出现“缺抓包/不知怎么配”的反馈；配套字幕内容与大纲知识点一一对应（OSPF 16%、BGP 17%、组播 9%），适合按大纲章节补理论，但不能替代配置与排障训练。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 7 : 反 1</span></summary>
+<div class="body">
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 7 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，技术专题评论来自 2025–2026 年视频；A62 的 H12-821 真题讲解字幕发布于 2021 年，已按已过期处理、不计入正反比例。若大纲模块权重调整，字幕与章节的对应关系需重新核验。</p>
+<p><b>交叉验证：</b>A51/A52 直接批评组播讲解缺抓包，A53/A54 是 QoS 配置层的具体疑问，与 A28 的“理论懂、实操束手无策”一致；A59/A60/A61 字幕覆盖 OSPF/BGP/组播原理，正好对应 H12-821 大纲三大模块。A55 观众自述的 SDN 理解属于个人类比，需限定，不构成对教学方式的反驳。</p>
+<p><b>引用关系：</b>主关注点：P2；亦支撑：P5</p>
+<h4>正面逐字原文（7）</h4><details class="ev">
+<summary><span class="eid">A51</span><span class="meta">评论 · 2025-05-10 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>说的太多，没有抓包讲解，等于零</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：1</span><span>来源日期：2025-05-10</span><span>rpid：262502275296</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A52</span><span class="meta">评论 · 2026-11-22 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>抓包才是本体，其他都是铺垫</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2026-11-22</span><span>rpid：320971614481</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A53</span><span class="meta">评论 · 2025-08-22 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>听了半天，硬是不知道怎么配[笑哭]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-22</span><span>rpid：273551180560</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A54</span><span class="meta">评论 · 2025-08-08 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>cbq在那个设备里面有？</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-08</span><span>rpid：270499821137</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A59</span><span class="meta">字幕 · 2026-04-15 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>动态路由协议通常分为两种类型：距离矢量路由协议和链路状态路由协议，典型代表分别是RIP协议和OSPF协议。OSPF建立路由表的过程包括建立邻居关系、建立邻接关系交互链路状态公告同步链路状态数据库、基于SPF算法得出最短路径树。OSPF网络可以划分成多个区域，非骨干区域一定要与骨干区域相连。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DSQLBREr2/" target="_blank" rel="noopener">B站视频字幕《动画讲解OSPF路由协议》（对应 H12-821 OSPF 16%）</a></span><span>赞数：0</span><span>来源日期：2026-04-15</span><span>rpid：—（字幕，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A60</span><span class="meta">字幕 · 2023-08-21 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>BGP选路要比较十三条规则：先看协议首选值，再看本地优先级，然后是手动聚合、自动聚合、network；AS_Path 经过的 AS 号越少越优先，上面那条路由因为 AS 号比下面短而被优选。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1YS4y1a7m5/" target="_blank" rel="noopener">B站视频字幕《H12-821实验讲解 BGP选路》（对应 H12-821 BGP 17%）</a></span><span>赞数：0</span><span>来源日期：2023-08-21</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A61</span><span class="meta">字幕 · 2024-09-05 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>IP组播有三种转发方式：一对一单播、一对多组播、一对所有广播。单播在点到多点场景中源要复制多份，占设备与链路带宽；广播默认不被路由器转发且安全性无法保证；组播源只发一份，只有接收者才收到。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频字幕《华为IP组播IGMP PIM协议讲解合集》（对应 H12-821 组播 9%）</a></span><span>赞数：0</span><span>来源日期：2024-09-05</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（1）</h4><details class="ev">
+<summary><span class="eid">A55</span><span class="meta">评论 · 2025-10-09 · 赞 0 · 需限定</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>意思是SDN类似AC和AP的形式外加可以在SDN控制器上跑各种自动化脚本进行编程，从而进行自动化运维是吧</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1tMyGYwEmU/" target="_blank" rel="noopener">B站视频《华为VRRP/BFD/SDN/VXLAN/NFV技术讲解合集》</a></span><span>赞数：0</span><span>来源日期：2025-10-09</span><span>rpid：277116439681</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details>
+</div></details><details class="claim">
+<summary><span class="cid">C16</span><span class="stmt">题库类视频评论暴露两个现实问题：考生担心题库改版（“下个月考试，题库改了没”），以及对“题目几乎一模一样”的来源有争议，考生口述为考后回忆带出而非官方泄题；因此练习题只能用于检测，不能当作稳定命中答案。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 1</span></summary>
+<div class="body">
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 2 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，A56 为 2025-03-06 评论、A57/A58 为 2026 年评论，均为考生自述而非官方声明；题库版本随时可能变化，结论只对当期有效。若官方发布样题或改变题型，需重新核验。</p>
+<p><b>交叉验证：</b>A56 说明考生在意题库时效性，A57 认为题目来自考后回忆、非官方泄露，A58 以反问质疑其来源。三方均为考生立场，无官方证据；按有边界处理，支撑“不背答案、错题回教材或实验验证”的用法。</p>
+<p><b>引用关系：</b>主关注点：P2；亦支撑：P6</p>
+<h4>正面逐字原文（2）</h4><details class="ev">
+<summary><span class="eid">A56</span><span class="meta">评论 · 2025-03-06 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>怎么看题库改了没，急急急下个月就要考试了</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1xFrQYFEu7/" target="_blank" rel="noopener">B站视频《最新版华为数通HCIP认证题库H12-821真题讲解》</a></span><span>赞数：1</span><span>来源日期：2025-03-06</span><span>rpid：256325984849</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A57</span><span class="meta">评论 · 2026-07-03 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>都是人家考完把题目带出来的，这种事情还用不上内鬼</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-07-03</span><span>rpid：307785829680</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（1）</h4><details class="ev">
+<summary><span class="eid">A58</span><span class="meta">评论 · 2026-11-12 · 赞 0 · 当前有效</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>这不是内鬼是什么[doge][doge][doge]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-11-12</span><span>rpid：323752968240</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details>
 </div></details>
 </div></details><details class="focus">
 <summary><span class="fid">P3</span><span class="fname">方向选择与版本</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 4 条结论</span></summary>
@@ -345,7 +418,7 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <summary><span class="cid">C14</span><span class="stmt">弹幕里的高频疑问集中在“华为还是思科”“IE/笔试难不难”“工资高不高”“是不是数通方向”，自称“大学生”与“社会人”的短弹幕数量接近；但样本高度集中在单个视频，不足以推断受众整体。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 6 : 反 0</span></summary>
 <div class="body">
 <p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 6 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 2 条（四类计数见总账）</p>
-<p><b>边界句：</b>截至 2026-12-09，12 个视频共抓到 65 条弹幕，其中 56 条集中在单个视频，9 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
+<p><b>边界句：</b>截至 2026-12-09，34 个视频共抓到 160 条弹幕，其中 56 条集中在单个 333 集视频，20 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
 <p><b>交叉验证：</b>A37 比较华为与思科，A38/A40 关注难度，A39 关注薪资，A42 确认方向，A41 认可讲解清晰度；A43/A44 的身份自称接近 1:1。A46/A47 为引流弹幕已过滤。主要边界是样本偏差而非结论冲突。</p>
 <p><b>引用关系：</b>主关注点：P3；亦支撑：P4、P6</p>
 <h4>正面逐字原文（6）</h4><details class="ev">
@@ -443,7 +516,7 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <summary><span class="cid">C14</span><span class="stmt">弹幕里的高频疑问集中在“华为还是思科”“IE/笔试难不难”“工资高不高”“是不是数通方向”，自称“大学生”与“社会人”的短弹幕数量接近；但样本高度集中在单个视频，不足以推断受众整体。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 6 : 反 0</span></summary>
 <div class="body">
 <p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 6 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 2 条（四类计数见总账）</p>
-<p><b>边界句：</b>截至 2026-12-09，12 个视频共抓到 65 条弹幕，其中 56 条集中在单个视频，9 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
+<p><b>边界句：</b>截至 2026-12-09，34 个视频共抓到 160 条弹幕，其中 56 条集中在单个 333 集视频，20 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
 <p><b>交叉验证：</b>A37 比较华为与思科，A38/A40 关注难度，A39 关注薪资，A42 确认方向，A41 认可讲解清晰度；A43/A44 的身份自称接近 1:1。A46/A47 为引流弹幕已过滤。主要边界是样本偏差而非结论冲突。</p>
 <p><b>引用关系：</b>主关注点：P4；亦支撑：P3、P6</p>
 <h4>正面逐字原文（6）</h4><details class="ev">
@@ -480,9 +553,9 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details>
 </div></details><details class="focus">
-<summary><span class="fid">P5</span><span class="fname">实验环境与工具链</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 4 条结论</span></summary>
+<summary><span class="fid">P5</span><span class="fname">实验环境与工具链</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 5 条结论</span></summary>
 <div class="body">
-<p class="summary">eNSP 能覆盖绝大多数 HCIP 路由交换实验，是真学而非背题的关键；“理论懂但故障不会排”是普遍痛点。安装阶段的虚拟化、防火墙、系统版本是实际卡点，按逐项排查处理。题库工具可做练习载体，但不能替代排障训练；B站评论区引流短句多，不能当路线依据。</p>
+<p class="summary">eNSP 能覆盖绝大多数 HCIP 路由交换实验，是真学而非背题的关键；“理论懂但故障不会排”是普遍痛点，技术专题视频下反复出现“缺抓包、不知怎么配”的反馈。安装阶段的虚拟化、防火墙、系统版本是实际卡点，按逐项排查处理。题库工具可做练习载体，但不能替代排障训练；B站评论区引流短句多，不能当路线依据。</p>
 <h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
 <details class="claim">
 <summary><span class="cid">C9</span><span class="stmt">实验是 HCIP 备考的必要环节，eNSP 是主流免费模拟器；“理论看得懂但复杂故障束手无策”是常见卡点，安装与虚拟化问题按软件版本、防火墙、虚拟化、内核安全逐项排查。</span><span class="tag 有边界">有边界</span><span class="tagf">当前有效</span><span class="ratio">正 5 : 反 0</span></summary>
@@ -519,13 +592,13 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details><details class="claim">
-<summary><span class="cid">C10</span><span class="stmt">B站网工课程评论区既有实质技术求助，也有大量“111/666/求安装包”引流短句；技术求助只能作为故障案例，不能代表学习路线共识。</span><span class="tag 有边界">有边界</span><span class="tagf">当前有效</span><span class="ratio">正 2 : 反 0</span></summary>
+<summary><span class="cid">C10</span><span class="stmt">B站网工课程评论区既有实质技术求助，也有大量“111/666/求安装包”引流短句；技术求助只能作为故障案例，不能代表学习路线共识。</span><span class="tag 有边界">有边界</span><span class="tagf">当前有效</span><span class="ratio">正 6 : 反 0</span></summary>
 <div class="body">
-<p><b>判定 / 时效：</b>有边界 / 当前有效　<b>比例：</b>正 2 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 8 条（四类计数见总账）</p>
-<p><b>边界句：</b>截至 2026-12-09，本次抓取 12 个视频的主楼与子评论共 57 条，其中 8 条纯引流已过滤；样本仍不足以推断评论区整体分布。若继续扩大采集量，需重新核验比例。</p>
-<p><b>交叉验证：</b>A01/A02 是完整的技术求助与回复，可支撑具体故障；A03/A04/A06/A32/A33/A34/A35/A36 为纯引流，已按弱相关过滤 8 条，不计入正反比例。样本以课程推广视频为主，存在选择偏差。</p>
+<p><b>判定 / 时效：</b>有边界 / 当前有效　<b>比例：</b>正 6 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 10 条（四类计数见总账）</p>
+<p><b>边界句：</b>截至 2026-12-09，本次抓取 34 个视频的主楼与子评论共 142 条，其中 10 条纯引流已过滤；样本以课程推广与技术专题视频为主，仍不足以推断评论区整体分布。若继续扩大采集量，需重新核验比例。</p>
+<p><b>交叉验证：</b>A01/A02 是完整的技术求助与回复，A51/A52 指出组播讲解缺抓包，A53/A54 是 QoS 配置层面的疑问与追问，均可支撑具体学习痛点；A03/A04/A06/A32/A33/A34/A35/A36/A63/A64/A66 为纯引流或风格调侃，已按弱相关过滤。样本存在课程推广视频的选择偏差。</p>
 <p><b>引用关系：</b>主关注点：P5；亦支撑：P6</p>
-<h4>正面逐字原文（2）</h4><details class="ev">
+<h4>正面逐字原文（6）</h4><details class="ev">
 <summary><span class="eid">A01</span><span class="meta">评论 · 2024-04-07 · 赞 4 · 需限定</span><span class="tag 有理">有理</span></summary>
 <div class="body">
 <blockquote>up 我看你视频学习到小型网络综合实验那块内外网配置都是正确的但是到内网转外网的那个路由器 NAT命中不了导致内外网无法ping通，我的ensp安装有问题路由器只能用基础路由器我怀疑是基础路由器无法使用你视频中的命令，ensp我重装了三遍外加重装了一次系统严格按照你ensp安装视频安装的，如果可以的希望你能帮我远程装一下ensp</blockquote>
@@ -535,6 +608,26 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="body">
 <blockquote>你这是ensp没有安装好的问题，可以检测下软件版本，防火墙是否关闭，虚拟化是否开启，内核安全有没有关等再不行，可以换个老点的win10系统试试</blockquote>
 <div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1Vf421f7UR/" target="_blank" rel="noopener">B站视频《【全333集】网络工程师从基础入门到进阶必学教程》</a></span><span>赞数：1</span><span>来源日期：2024-04-07</span><span>rpid：215833137312</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A51</span><span class="meta">评论 · 2025-05-10 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>说的太多，没有抓包讲解，等于零</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：1</span><span>来源日期：2025-05-10</span><span>rpid：262502275296</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A52</span><span class="meta">评论 · 2026-11-22 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>抓包才是本体，其他都是铺垫</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2026-11-22</span><span>rpid：320971614481</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A53</span><span class="meta">评论 · 2025-08-22 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>听了半天，硬是不知道怎么配[笑哭]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-22</span><span>rpid：273551180560</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A54</span><span class="meta">评论 · 2025-08-08 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>cbq在那个设备里面有？</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-08</span><span>rpid：270499821137</span><span>时效：需限定</span><span>过滤：无</span></div>
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details><details class="claim">
@@ -580,11 +673,60 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <blockquote>题库适合查漏，不适合替代理解。错题必须回到教材或实验验证原因。</blockquote>
 <div class="kv"><span>出处：<a href="https://www.spoto.net/cloud/12820.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom考什么？考试科目和学习内容整理》</a></span><span>赞数：0</span><span>来源日期：2026-10-08</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
 </div></details>
+</div></details><details class="claim">
+<summary><span class="cid">C15</span><span class="stmt">技术专题视频的教学方式偏重原理讲述，评论反复出现“缺抓包/不知怎么配”的反馈；配套字幕内容与大纲知识点一一对应（OSPF 16%、BGP 17%、组播 9%），适合按大纲章节补理论，但不能替代配置与排障训练。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 7 : 反 1</span></summary>
+<div class="body">
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 7 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，技术专题评论来自 2025–2026 年视频；A62 的 H12-821 真题讲解字幕发布于 2021 年，已按已过期处理、不计入正反比例。若大纲模块权重调整，字幕与章节的对应关系需重新核验。</p>
+<p><b>交叉验证：</b>A51/A52 直接批评组播讲解缺抓包，A53/A54 是 QoS 配置层的具体疑问，与 A28 的“理论懂、实操束手无策”一致；A59/A60/A61 字幕覆盖 OSPF/BGP/组播原理，正好对应 H12-821 大纲三大模块。A55 观众自述的 SDN 理解属于个人类比，需限定，不构成对教学方式的反驳。</p>
+<p><b>引用关系：</b>主关注点：P5；亦支撑：P2</p>
+<h4>正面逐字原文（7）</h4><details class="ev">
+<summary><span class="eid">A51</span><span class="meta">评论 · 2025-05-10 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>说的太多，没有抓包讲解，等于零</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：1</span><span>来源日期：2025-05-10</span><span>rpid：262502275296</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A52</span><span class="meta">评论 · 2026-11-22 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>抓包才是本体，其他都是铺垫</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2026-11-22</span><span>rpid：320971614481</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A53</span><span class="meta">评论 · 2025-08-22 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>听了半天，硬是不知道怎么配[笑哭]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-22</span><span>rpid：273551180560</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A54</span><span class="meta">评论 · 2025-08-08 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>cbq在那个设备里面有？</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-08</span><span>rpid：270499821137</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A59</span><span class="meta">字幕 · 2026-04-15 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>动态路由协议通常分为两种类型：距离矢量路由协议和链路状态路由协议，典型代表分别是RIP协议和OSPF协议。OSPF建立路由表的过程包括建立邻居关系、建立邻接关系交互链路状态公告同步链路状态数据库、基于SPF算法得出最短路径树。OSPF网络可以划分成多个区域，非骨干区域一定要与骨干区域相连。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DSQLBREr2/" target="_blank" rel="noopener">B站视频字幕《动画讲解OSPF路由协议》（对应 H12-821 OSPF 16%）</a></span><span>赞数：0</span><span>来源日期：2026-04-15</span><span>rpid：—（字幕，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A60</span><span class="meta">字幕 · 2023-08-21 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>BGP选路要比较十三条规则：先看协议首选值，再看本地优先级，然后是手动聚合、自动聚合、network；AS_Path 经过的 AS 号越少越优先，上面那条路由因为 AS 号比下面短而被优选。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1YS4y1a7m5/" target="_blank" rel="noopener">B站视频字幕《H12-821实验讲解 BGP选路》（对应 H12-821 BGP 17%）</a></span><span>赞数：0</span><span>来源日期：2023-08-21</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A61</span><span class="meta">字幕 · 2024-09-05 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>IP组播有三种转发方式：一对一单播、一对多组播、一对所有广播。单播在点到多点场景中源要复制多份，占设备与链路带宽；广播默认不被路由器转发且安全性无法保证；组播源只发一份，只有接收者才收到。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频字幕《华为IP组播IGMP PIM协议讲解合集》（对应 H12-821 组播 9%）</a></span><span>赞数：0</span><span>来源日期：2024-09-05</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（1）</h4><details class="ev">
+<summary><span class="eid">A55</span><span class="meta">评论 · 2025-10-09 · 赞 0 · 需限定</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>意思是SDN类似AC和AP的形式外加可以在SDN控制器上跑各种自动化脚本进行编程，从而进行自动化运维是吧</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1tMyGYwEmU/" target="_blank" rel="noopener">B站视频《华为VRRP/BFD/SDN/VXLAN/NFV技术讲解合集》</a></span><span>赞数：0</span><span>来源日期：2025-10-09</span><span>rpid：277116439681</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details>
 </div></details>
 </div></details><details class="focus">
-<summary><span class="fid">P6</span><span class="fname">证书价值与风险</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 5 条结论</span></summary>
+<summary><span class="fid">P6</span><span class="fname">证书价值与风险</span><span class="tag 有边界">有边界</span><span class="cnt">支撑 6 条结论</span></summary>
 <div class="body">
-<p class="summary">HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本口径混淆与费用口径不一致：HCIP 现行大纲 V1.0、换版消息多来自 HCIE，费用按结算页、证书 3 年内重认证，三项都需定期复核。弹幕对“难不难、工资高不高”的关注只能反映预期，不能当薪酬证据。</p>
+<p class="summary">HCIP 的价值在“通用入门凭证”，不保证涨薪；HCIA 含金量偏低是培训机构立场而非官方结论。主要风险是版本口径混淆、费用口径不一致与题库时效：HCIP 现行大纲 V1.0、换版消息多来自 HCIE，费用按结算页、证书 3 年内重认证，三项都需定期复核；题库题目来源靠考生回忆口述，随时可能改版，不能当稳定答案。弹幕对“难不难、工资高不高”的关注只能反映预期，不能当薪酬证据。</p>
 <h4>支撑的第二手结论（点击展开边界与正反原文）</h4>
 <details class="claim">
 <summary><span class="cid">C5</span><span class="stmt">HCIP 两门成绩须在通过首门后 18 个月内完成另一门，证书有效期 3 年，到期前可按同方向考试重认证。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 0</span></summary>
@@ -664,13 +806,13 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DfUfY7EEX/" target="_blank" rel="noopener">B站视频字幕《B站最通俗易懂的华为认证数通网络技术入门课》</a></span><span>赞数：0</span><span>来源日期：2024-11-19</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
 </div></details>
 </div></details><details class="claim">
-<summary><span class="cid">C10</span><span class="stmt">B站网工课程评论区既有实质技术求助，也有大量“111/666/求安装包”引流短句；技术求助只能作为故障案例，不能代表学习路线共识。</span><span class="tag 有边界">有边界</span><span class="tagf">当前有效</span><span class="ratio">正 2 : 反 0</span></summary>
+<summary><span class="cid">C10</span><span class="stmt">B站网工课程评论区既有实质技术求助，也有大量“111/666/求安装包”引流短句；技术求助只能作为故障案例，不能代表学习路线共识。</span><span class="tag 有边界">有边界</span><span class="tagf">当前有效</span><span class="ratio">正 6 : 反 0</span></summary>
 <div class="body">
-<p><b>判定 / 时效：</b>有边界 / 当前有效　<b>比例：</b>正 2 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 8 条（四类计数见总账）</p>
-<p><b>边界句：</b>截至 2026-12-09，本次抓取 12 个视频的主楼与子评论共 57 条，其中 8 条纯引流已过滤；样本仍不足以推断评论区整体分布。若继续扩大采集量，需重新核验比例。</p>
-<p><b>交叉验证：</b>A01/A02 是完整的技术求助与回复，可支撑具体故障；A03/A04/A06/A32/A33/A34/A35/A36 为纯引流，已按弱相关过滤 8 条，不计入正反比例。样本以课程推广视频为主，存在选择偏差。</p>
+<p><b>判定 / 时效：</b>有边界 / 当前有效　<b>比例：</b>正 6 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 10 条（四类计数见总账）</p>
+<p><b>边界句：</b>截至 2026-12-09，本次抓取 34 个视频的主楼与子评论共 142 条，其中 10 条纯引流已过滤；样本以课程推广与技术专题视频为主，仍不足以推断评论区整体分布。若继续扩大采集量，需重新核验比例。</p>
+<p><b>交叉验证：</b>A01/A02 是完整的技术求助与回复，A51/A52 指出组播讲解缺抓包，A53/A54 是 QoS 配置层面的疑问与追问，均可支撑具体学习痛点；A03/A04/A06/A32/A33/A34/A35/A36/A63/A64/A66 为纯引流或风格调侃，已按弱相关过滤。样本存在课程推广视频的选择偏差。</p>
 <p><b>引用关系：</b>主关注点：P6；亦支撑：P5</p>
-<h4>正面逐字原文（2）</h4><details class="ev">
+<h4>正面逐字原文（6）</h4><details class="ev">
 <summary><span class="eid">A01</span><span class="meta">评论 · 2024-04-07 · 赞 4 · 需限定</span><span class="tag 有理">有理</span></summary>
 <div class="body">
 <blockquote>up 我看你视频学习到小型网络综合实验那块内外网配置都是正确的但是到内网转外网的那个路由器 NAT命中不了导致内外网无法ping通，我的ensp安装有问题路由器只能用基础路由器我怀疑是基础路由器无法使用你视频中的命令，ensp我重装了三遍外加重装了一次系统严格按照你ensp安装视频安装的，如果可以的希望你能帮我远程装一下ensp</blockquote>
@@ -680,13 +822,33 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="body">
 <blockquote>你这是ensp没有安装好的问题，可以检测下软件版本，防火墙是否关闭，虚拟化是否开启，内核安全有没有关等再不行，可以换个老点的win10系统试试</blockquote>
 <div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1Vf421f7UR/" target="_blank" rel="noopener">B站视频《【全333集】网络工程师从基础入门到进阶必学教程》</a></span><span>赞数：1</span><span>来源日期：2024-04-07</span><span>rpid：215833137312</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A51</span><span class="meta">评论 · 2025-05-10 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>说的太多，没有抓包讲解，等于零</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：1</span><span>来源日期：2025-05-10</span><span>rpid：262502275296</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A52</span><span class="meta">评论 · 2026-11-22 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>抓包才是本体，其他都是铺垫</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2026-11-22</span><span>rpid：320971614481</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A53</span><span class="meta">评论 · 2025-08-22 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>听了半天，硬是不知道怎么配[笑哭]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-22</span><span>rpid：273551180560</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A54</span><span class="meta">评论 · 2025-08-08 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>cbq在那个设备里面有？</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-08</span><span>rpid：270499821137</span><span>时效：需限定</span><span>过滤：无</span></div>
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
 </div></details><details class="claim">
 <summary><span class="cid">C14</span><span class="stmt">弹幕里的高频疑问集中在“华为还是思科”“IE/笔试难不难”“工资高不高”“是不是数通方向”，自称“大学生”与“社会人”的短弹幕数量接近；但样本高度集中在单个视频，不足以推断受众整体。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 6 : 反 0</span></summary>
 <div class="body">
 <p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 6 : 反 0（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 2 条（四类计数见总账）</p>
-<p><b>边界句：</b>截至 2026-12-09，12 个视频共抓到 65 条弹幕，其中 56 条集中在单个视频，9 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
+<p><b>边界句：</b>截至 2026-12-09，34 个视频共抓到 160 条弹幕，其中 56 条集中在单个 333 集视频，20 个视频无弹幕；身份投票为短弹幕，不能代表全部观众。若扩大高播放量视频样本，需重新核验。</p>
 <p><b>交叉验证：</b>A37 比较华为与思科，A38/A40 关注难度，A39 关注薪资，A42 确认方向，A41 认可讲解清晰度；A43/A44 的身份自称接近 1:1。A46/A47 为引流弹幕已过滤。主要边界是样本偏差而非结论冲突。</p>
 <p><b>引用关系：</b>主关注点：P6；亦支撑：P3、P4</p>
 <h4>正面逐字原文（6）</h4><details class="ev">
@@ -721,9 +883,33 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1Vf421f7UR/" target="_blank" rel="noopener">B站弹幕《【全333集】网络工程师从基础入门到进阶必学教程》</a></span><span>赞数：0</span><span>来源日期：2024-03-29</span><span>弹幕ID(dmid)：1876745681843088128</span><span>时效：需限定</span><span>过滤：无</span></div>
 </div></details>
 <h4>反面逐字原文（0）</h4><p class='none'>无有效反面原文</p>
+</div></details><details class="claim">
+<summary><span class="cid">C16</span><span class="stmt">题库类视频评论暴露两个现实问题：考生担心题库改版（“下个月考试，题库改了没”），以及对“题目几乎一模一样”的来源有争议，考生口述为考后回忆带出而非官方泄题；因此练习题只能用于检测，不能当作稳定命中答案。</span><span class="tag 有边界">有边界</span><span class="tagf">需限定</span><span class="ratio">正 2 : 反 1</span></summary>
+<div class="body">
+<p><b>判定 / 时效：</b>有边界 / 需限定　<b>比例：</b>正 2 : 反 1（按引用条数，过滤与纯已过期不计）　<b>过滤标注：</b>过滤 0 条</p>
+<p><b>边界句：</b>截至 2026-12-09，A56 为 2025-03-06 评论、A57/A58 为 2026 年评论，均为考生自述而非官方声明；题库版本随时可能变化，结论只对当期有效。若官方发布样题或改变题型，需重新核验。</p>
+<p><b>交叉验证：</b>A56 说明考生在意题库时效性，A57 认为题目来自考后回忆、非官方泄露，A58 以反问质疑其来源。三方均为考生立场，无官方证据；按有边界处理，支撑“不背答案、错题回教材或实验验证”的用法。</p>
+<p><b>引用关系：</b>主关注点：P6；亦支撑：P2</p>
+<h4>正面逐字原文（2）</h4><details class="ev">
+<summary><span class="eid">A56</span><span class="meta">评论 · 2025-03-06 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>怎么看题库改了没，急急急下个月就要考试了</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1xFrQYFEu7/" target="_blank" rel="noopener">B站视频《最新版华为数通HCIP认证题库H12-821真题讲解》</a></span><span>赞数：1</span><span>来源日期：2025-03-06</span><span>rpid：256325984849</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A57</span><span class="meta">评论 · 2026-07-03 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>都是人家考完把题目带出来的，这种事情还用不上内鬼</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-07-03</span><span>rpid：307785829680</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details>
+<h4>反面逐字原文（1）</h4><details class="ev">
+<summary><span class="eid">A58</span><span class="meta">评论 · 2026-11-12 · 赞 0 · 当前有效</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>这不是内鬼是什么[doge][doge][doge]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-11-12</span><span>rpid：323752968240</span><span>时效：当前有效</span><span>过滤：无</span></div>
 </div></details>
 </div></details>
-<h2>附：全部第一手语料（50 条，逐字原文可抽查）</h2>
+</div></details>
+<h2>附：全部第一手语料（66 条，逐字原文可抽查）</h2>
 <p class="line">评论保留 rpid；弹幕保留 dmid 与视频内出现时间；字幕与网页无 rpid/dmid 已显式标注，不伪造。弹幕赞数由抽样接口补采，全量 XML 接口不返回赞数。</p>
 <details class="ev">
 <summary><span class="eid">A01</span><span class="meta">评论 · 2024-04-07 · 赞 4 · 需限定</span><span class="tag 有理">有理</span></summary>
@@ -977,6 +1163,86 @@ details.ev{margin:6px 0}details.ev summary{padding:8px 10px}details.claim{margin
 <div class="body">
 <blockquote>华为认证HCIP-Datacom-Advanced Routing Switching Technology V1.0 考试大纲：H12-831，180USD，90min，600/1000；知识点占比 IPv6路由20%、MPLS技术19%、IGP高级特性17%等8个模块。</blockquote>
 <div class="kv"><span>出处：<a href="https://www.spoto.net/knowledge/network/tecpopular/3743.html" target="_blank" rel="noopener">SPOTO《HCIP-Datacom-Advanced Routing &amp; Switching Technology V1.0 考试大纲》（授权培训伙伴，已降权）</a></span><span>赞数：0</span><span>来源日期：2026-04-29</span><span>rpid：—（网页，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A51</span><span class="meta">评论 · 2025-05-10 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>说的太多，没有抓包讲解，等于零</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：1</span><span>来源日期：2025-05-10</span><span>rpid：262502275296</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A52</span><span class="meta">评论 · 2026-11-22 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>抓包才是本体，其他都是铺垫</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频《华为IP组播IGMP PIM协议讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2026-11-22</span><span>rpid：320971614481</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A53</span><span class="meta">评论 · 2025-08-22 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>听了半天，硬是不知道怎么配[笑哭]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-22</span><span>rpid：273551180560</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A54</span><span class="meta">评论 · 2025-08-08 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>cbq在那个设备里面有？</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV14atjzCExG/" target="_blank" rel="noopener">B站视频《华为QOS技术讲解合集》（技术专题）</a></span><span>赞数：0</span><span>来源日期：2025-08-08</span><span>rpid：270499821137</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A55</span><span class="meta">评论 · 2025-10-09 · 赞 0 · 需限定</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>意思是SDN类似AC和AP的形式外加可以在SDN控制器上跑各种自动化脚本进行编程，从而进行自动化运维是吧</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1tMyGYwEmU/" target="_blank" rel="noopener">B站视频《华为VRRP/BFD/SDN/VXLAN/NFV技术讲解合集》</a></span><span>赞数：0</span><span>来源日期：2025-10-09</span><span>rpid：277116439681</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A56</span><span class="meta">评论 · 2025-03-06 · 赞 1 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>怎么看题库改了没，急急急下个月就要考试了</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1xFrQYFEu7/" target="_blank" rel="noopener">B站视频《最新版华为数通HCIP认证题库H12-821真题讲解》</a></span><span>赞数：1</span><span>来源日期：2025-03-06</span><span>rpid：256325984849</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A57</span><span class="meta">评论 · 2026-07-03 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>都是人家考完把题目带出来的，这种事情还用不上内鬼</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-07-03</span><span>rpid：307785829680</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A58</span><span class="meta">评论 · 2026-11-12 · 赞 0 · 当前有效</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>这不是内鬼是什么[doge][doge][doge]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1F5KD6tEXk/" target="_blank" rel="noopener">B站视频《华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样》</a></span><span>赞数：0</span><span>来源日期：2026-11-12</span><span>rpid：323752968240</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A59</span><span class="meta">字幕 · 2026-04-15 · 赞 0 · 当前有效</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>动态路由协议通常分为两种类型：距离矢量路由协议和链路状态路由协议，典型代表分别是RIP协议和OSPF协议。OSPF建立路由表的过程包括建立邻居关系、建立邻接关系交互链路状态公告同步链路状态数据库、基于SPF算法得出最短路径树。OSPF网络可以划分成多个区域，非骨干区域一定要与骨干区域相连。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DSQLBREr2/" target="_blank" rel="noopener">B站视频字幕《动画讲解OSPF路由协议》（对应 H12-821 OSPF 16%）</a></span><span>赞数：0</span><span>来源日期：2026-04-15</span><span>rpid：—（字幕，无 rpid）</span><span>时效：当前有效</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A60</span><span class="meta">字幕 · 2023-08-21 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>BGP选路要比较十三条规则：先看协议首选值，再看本地优先级，然后是手动聚合、自动聚合、network；AS_Path 经过的 AS 号越少越优先，上面那条路由因为 AS 号比下面短而被优选。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1YS4y1a7m5/" target="_blank" rel="noopener">B站视频字幕《H12-821实验讲解 BGP选路》（对应 H12-821 BGP 17%）</a></span><span>赞数：0</span><span>来源日期：2023-08-21</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A61</span><span class="meta">字幕 · 2024-09-05 · 赞 0 · 需限定</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>IP组播有三种转发方式：一对一单播、一对多组播、一对所有广播。单播在点到多点场景中源要复制多份，占设备与链路带宽；广播默认不被路由器转发且安全性无法保证；组播源只发一份，只有接收者才收到。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1L3pTeFEde/" target="_blank" rel="noopener">B站视频字幕《华为IP组播IGMP PIM协议讲解合集》（对应 H12-821 组播 9%）</a></span><span>赞数：0</span><span>来源日期：2024-09-05</span><span>rpid：—（字幕，无 rpid）</span><span>时效：需限定</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A62</span><span class="meta">字幕 · 2021-12-20 · 赞 0 · 已过期</span><span class="tag 有理">有理</span></summary>
+<div class="body">
+<blockquote>在MPLS网络当中，标签操作分压入、交换、弹出：入节点给数据打标签，中间设备交换标签，出节点移除标签。Type3 LSA 由 ABR 产生，用来描述其它区域的路由信息；MED 用于不同自治系统之间的选路。</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1ZL4y1J7Fy/" target="_blank" rel="noopener">B站视频字幕《HCIP-Datacom考试技术重点讲解》（H12-821 真题逐题，视频发布于 2021）</a></span><span>赞数：0</span><span>来源日期：2021-12-20</span><span>rpid：—（字幕，无 rpid）</span><span>时效：已过期</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A63</span><span class="meta">评论 · 2026-04-16 · 赞 4 · 当前有效</span><span class="tag filtered">过滤</span></summary>
+<div class="body">
+<blockquote>浓烈的上世纪中小学教学视频的风格[doge]</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DSQLBREr2/" target="_blank" rel="noopener">B站视频《动画讲解OSPF路由协议》</a></span><span>赞数：4</span><span>来源日期：2026-04-16</span><span>rpid：296380820065</span><span>时效：当前有效</span><span>过滤：自相矛盾或弱相关</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A64</span><span class="meta">评论 · 2026-08-05 · 赞 0 · 当前有效</span><span class="tag filtered">过滤</span></summary>
+<div class="body">
+<blockquote>队长，这种动画讲解哪里还有呢，想看看</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1DSQLBREr2/" target="_blank" rel="noopener">B站视频《动画讲解OSPF路由协议》</a></span><span>赞数：0</span><span>来源日期：2026-08-05</span><span>rpid：312315837344</span><span>时效：当前有效</span><span>过滤：自相矛盾或弱相关</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A65</span><span class="meta">评论 · 2021-12-21 · 赞 2 · 已过期</span><span class="tag 需限定">需限定</span></summary>
+<div class="body">
+<blockquote>正在准备HCIP的考试，这视频雪中送炭</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1ZL4y1J7Fy/" target="_blank" rel="noopener">B站视频《HCIP-Datacom考试技术重点讲解》</a></span><span>赞数：2</span><span>来源日期：2021-12-21</span><span>rpid：95899143808</span><span>时效：已过期</span><span>过滤：无</span></div>
+</div></details><details class="ev">
+<summary><span class="eid">A66</span><span class="meta">评论 · 2025-09-20 · 赞 1 · 需限定</span><span class="tag filtered">过滤</span></summary>
+<div class="body">
+<blockquote>更多课程，请看看这里吧 https://b23.tv/mall-bUNCF-zX9IDg2hYe</blockquote>
+<div class="kv"><span>出处：<a href="https://www.bilibili.com/video/BV1BBpozAEwD/" target="_blank" rel="noopener">B站视频《831题库BGP部分讲解》</a></span><span>赞数：1</span><span>来源日期：2025-09-20</span><span>rpid：276651828256</span><span>时效：需限定</span><span>过滤：自相矛盾或弱相关</span></div>
 </div></details>
 <p class="note">比例口径：正 / 反按引用条数统计，不按百分比；判为有理或需限定且时效非纯“已过期”的引用计入，被过滤条目与纯已过期条目不计入分子分母（标注“作为历史背景”保留者除外）。判定三级：已定论＝反面≈0；有边界＝正面胜但需限定；争议未决≈1:1。时效三级：当前有效 / 需限定 / 已过期。三层加工关系：第一手原文 → 逐条判定为独立第二手结论（不合并）→ 按关注点再综合为第三手，同一结论可支撑多个关注点并标“亦支撑”。官方入口为动态页面，本次未能静态核对，所有费用与科目结论均以华为人才在线及 Pearson VUE 预约页为准。</p>
 </div><script>

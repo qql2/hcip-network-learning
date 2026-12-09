@@ -20,11 +20,7 @@ HEADERS = {
     "Referer": "https://www.bilibili.com/",
 }
 
-BVIDS = [
-    "BV1Vf421f7UR", "BV1DfUfY7EEX", "BV1E4uR61EqM", "BV1eTh76nECH",
-    "BV1jCdcBME6C", "BV1qFp36HEHB", "BV1Wo4y1W7BG", "BV1eWQtBwEHv",
-    "BV1RyKQ6RE8D", "BV1TMHQ6LEFT", "BV1xN4y1b7zU", "BV1TEgk64EMN",
-]
+from video_ids import BVIDS  # 34 个视频，评论/弹幕采集共用清单
 
 
 def get(url):

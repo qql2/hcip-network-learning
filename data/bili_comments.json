@@ -621,6 +621,968 @@
           "text": "https://b23.tv/mall-QPng3-zGn24qYUWO"
         }
       ]
+    },
+    {
+      "bvid": "BV1VNt3e7EHG",
+      "aid": 113156215086177,
+      "title": "华为MPLS VPN技术原理与配置讲解合集 HCIP+HCIA+HCIE 华为认证 题库 datacom 数通",
+      "pubdate": "2024-09-18",
+      "url": "https://www.bilibili.com/video/BV1VNt3e7EHG/",
+      "comments": [
+        {
+          "rpid": "244379286865",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 4,
+          "date": "2024-10-14",
+          "text": "免费5000G华为HCIP-HCIA-HCIE学习资料点这：https://www.bilibili.com/opus/967624439263920133/"
+        },
+        {
+          "rpid": "243912704384",
+          "parent_rpid": "0",
+          "uname": "bili_48555342383",
+          "level": 5,
+          "like": 4,
+          "date": "2024-10-06",
+          "text": "这个可以，官方课程"
+        },
+        {
+          "rpid": "294403573888",
+          "parent_rpid": "0",
+          "uname": "欣然小宇",
+          "level": 6,
+          "like": 1,
+          "date": "2026-03-04",
+          "text": "@葵叶叶叶子来学"
+        },
+        {
+          "rpid": "294446741952",
+          "parent_rpid": "294403573888",
+          "uname": "葵叶叶叶子",
+          "level": 6,
+          "like": 0,
+          "date": "2026-03-04",
+          "text": "何用法"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1L3pTeFEde",
+      "aid": 113082898776658,
+      "title": "华为IP组播IGMP PIM协议讲解合集 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2024-09-05",
+      "url": "https://www.bilibili.com/video/BV1L3pTeFEde/",
+      "comments": [
+        {
+          "rpid": "264824397648",
+          "parent_rpid": "0",
+          "uname": "滕小布",
+          "level": 4,
+          "like": 2,
+          "date": "2025-06-06",
+          "text": "主播的声音很好听！"
+        },
+        {
+          "rpid": "322604055329",
+          "parent_rpid": "264824397648",
+          "uname": "鱼音绕梁灬",
+          "level": 2,
+          "like": 0,
+          "date": "2026-12-08",
+          "text": "声音好听我也听了三分钟 [热词系列_妙啊]"
+        },
+        {
+          "rpid": "245030154033",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2024-10-23",
+          "text": "免费五千G华为HCIP-HCIA-HCIE学习资料点这：https://www.bilibili.com/opus/967624439263920133/"
+        },
+        {
+          "rpid": "262502275296",
+          "parent_rpid": "0",
+          "uname": "爱使人间美好",
+          "level": 3,
+          "like": 1,
+          "date": "2025-05-10",
+          "text": "说的太多，没有抓包讲解，等于零"
+        },
+        {
+          "rpid": "320971614481",
+          "parent_rpid": "262502275296",
+          "uname": "鱼音绕梁灬",
+          "level": 2,
+          "like": 0,
+          "date": "2026-11-22",
+          "text": "抓包才是本体，其他都是铺垫 [热词系列_芜湖起飞][热词系列_道友请了]"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1tMyGYwEmU",
+      "aid": 113326335987884,
+      "title": "华为VRRP/BFD/SDN/VXLAN/NFV技术讲解合集 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2024-10-18",
+      "url": "https://www.bilibili.com/video/BV1tMyGYwEmU/",
+      "comments": [
+        {
+          "rpid": "244646418497",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2024-10-18",
+          "text": "免费五千G华为HCIP-HCIA-HCIE学习资料戳此：https://www.bilibili.com/opus/967624439263920133/"
+        },
+        {
+          "rpid": "277116439681",
+          "parent_rpid": "0",
+          "uname": "migratory_animal",
+          "level": 6,
+          "like": 0,
+          "date": "2025-10-09",
+          "text": "意思是SDN类似AC和AP的形式外加可以在SDN控制器上跑各种自动化脚本进行编程，从而进行自动化运维是吧"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1DSQLBREr2",
+      "aid": 116405642989842,
+      "title": "动画讲解OSPF路由协议 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2026-04-15",
+      "url": "https://www.bilibili.com/video/BV1DSQLBREr2/",
+      "comments": [
+        {
+          "rpid": "296380820065",
+          "parent_rpid": "0",
+          "uname": "夜紫凝霜",
+          "level": 6,
+          "like": 4,
+          "date": "2026-04-16",
+          "text": "浓烈的上世纪中小学教学视频的风格[doge]"
+        },
+        {
+          "rpid": "296248731665",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2026-04-15",
+          "text": "免费5000G华为HCIP-HCIP-HCIE学习资源点这：https://www.bilibili.com/read/cv39413658/?jump_opus=1"
+        },
+        {
+          "rpid": "312315837344",
+          "parent_rpid": "0",
+          "uname": "李丶君陌",
+          "level": 5,
+          "like": 0,
+          "date": "2026-08-05",
+          "text": "队长，这种动画讲解哪里还有呢，想看看"
+        }
+      ]
+    },
+    {
+      "bvid": "BV14atjzCExG",
+      "aid": 114973992882757,
+      "title": "华为QOS技术讲解合集 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2025-08-05",
+      "url": "https://www.bilibili.com/video/BV14atjzCExG/",
+      "comments": [
+        {
+          "rpid": "270138895233",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2025-08-05",
+          "text": "免费五千G华为HCIP+HCIP+HCIE学习资源点此：https://www.bilibili.com/read/cv39413658/?jump_opus=1"
+        },
+        {
+          "rpid": "273551180560",
+          "parent_rpid": "0",
+          "uname": "Rainhow-",
+          "level": 5,
+          "like": 0,
+          "date": "2025-08-22",
+          "text": "听了半天，硬是不知道怎么配[笑哭]"
+        },
+        {
+          "rpid": "270499821137",
+          "parent_rpid": "0",
+          "uname": "犹有傲霜枝",
+          "level": 6,
+          "like": 0,
+          "date": "2025-08-08",
+          "text": "cbq在那个设备里面有？"
+        }
+      ]
+    },
+    {
+      "bvid": "BV15M9dYWE2A",
+      "aid": 114109412546526,
+      "title": "（数通HCIE/HCIP/HCIA）誉天杨丰宇老师亲授：数通HCIE高频考试考点讲解：MPLS LDP原理与配置",
+      "pubdate": "2025-03-05",
+      "url": "https://www.bilibili.com/video/BV15M9dYWE2A/",
+      "comments": [
+        {
+          "rpid": "257047962528",
+          "parent_rpid": "0",
+          "uname": "嵗弦偷偷",
+          "level": 6,
+          "like": 1,
+          "date": "2025-03-05",
+          "text": "感谢老师[打call]"
+        },
+        {
+          "rpid": "256335544657",
+          "parent_rpid": "0",
+          "uname": "武汉誉天",
+          "level": 5,
+          "like": 1,
+          "date": "2025-03-06",
+          "text": "学习资料、试听课、就业推荐，团报优惠  https://b23.tv/mall-NwOgp-14cF2hBsdma"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1x3QeBeE7C",
+      "aid": 116400760821979,
+      "title": "动画讲解BGP路由协议 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2026-04-14",
+      "url": "https://www.bilibili.com/video/BV1x3QeBeE7C/",
+      "comments": [
+        {
+          "rpid": "296160315201",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2026-04-14",
+          "text": "免费五千G华为HCIP-HCIP-HCIE学习资源点此：https://www.bilibili.com/read/cv39413658/?jump_opus=1"
+        },
+        {
+          "rpid": "297134954817",
+          "parent_rpid": "0",
+          "uname": "恶魔Ds",
+          "level": 4,
+          "like": 1,
+          "date": "2026-04-23",
+          "text": "说话说一半"
+        },
+        {
+          "rpid": "299058232224",
+          "parent_rpid": "0",
+          "uname": "在呢炸开",
+          "level": 5,
+          "like": 0,
+          "date": "2026-04-16",
+          "text": "[支持][支持][支持]"
+        }
+      ]
+    },
+    {
+      "bvid": "BV13DURYNETY",
+      "aid": 113524374772257,
+      "title": "华为跨域VPN方案原理和配置讲解合集 OptionA-B-C HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2024-11-22",
+      "url": "https://www.bilibili.com/video/BV13DURYNETY/",
+      "comments": [
+        {
+          "rpid": "259787801137",
+          "parent_rpid": "0",
+          "uname": "jevycarol111",
+          "level": 6,
+          "like": 1,
+          "date": "2025-04-18",
+          "text": "感觉声音有点小"
+        },
+        {
+          "rpid": "247404603393",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 1,
+          "date": "2024-11-22",
+          "text": "免费五千G华为HCIP-HCIA+HCIE学习资源点此：https://www.bilibili.com/read/cv39413658/?jump_opus=1"
+        }
+      ]
+    },
+    {
+      "bvid": "BV13Cd4BPEVj",
+      "aid": 116411380799445,
+      "title": "动画讲解MPLS协议 HCIP+HCIA+HCIE 华为认证 题库",
+      "pubdate": "2026-04-16",
+      "url": "https://www.bilibili.com/video/BV13Cd4BPEVj/",
+      "comments": [
+        {
+          "rpid": "296350189185",
+          "parent_rpid": "0",
+          "uname": "ICT网络攻城狮",
+          "level": 5,
+          "like": 2,
+          "date": "2026-04-16",
+          "text": "免费五千G华为HCIP+HCIP+HCIE学习资源点这：https://www.bilibili.com/read/cv39413658/?jump_opus=1"
+        },
+        {
+          "rpid": "299154463792",
+          "parent_rpid": "0",
+          "uname": "为所欲为异灵术1",
+          "level": 5,
+          "like": 0,
+          "date": "2026-04-17",
+          "text": "做的不错"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1ZL4y1J7Fy",
+      "aid": 849949832,
+      "title": "【HCIP-Datacom考试讲解陆续更新】最新华为认证HCIP-Datacom考试技术重点",
+      "pubdate": "2021-12-20",
+      "url": "https://www.bilibili.com/video/BV1ZL4y1J7Fy/",
+      "comments": [
+        {
+          "rpid": "95899143808",
+          "parent_rpid": "0",
+          "uname": "小姐姐nvn",
+          "level": 2,
+          "like": 2,
+          "date": "2021-12-21",
+          "text": "正在准备HCIP的考试，这视频雪中送炭"
+        },
+        {
+          "rpid": "95899687936",
+          "parent_rpid": "95899143808",
+          "uname": "YESLAB新网工",
+          "level": 5,
+          "like": 0,
+          "date": "2021-12-21",
+          "text": "小姐姐竟然也来考？[doge]"
+        },
+        {
+          "rpid": "97318982096",
+          "parent_rpid": "0",
+          "uname": "咬齿切牙",
+          "level": 6,
+          "like": 0,
+          "date": "2022-01-03",
+          "text": "考完了才刷到[大哭]，不过还好过了"
+        },
+        {
+          "rpid": "97320820464",
+          "parent_rpid": "97318982096",
+          "uname": "YESLAB新网工",
+          "level": 5,
+          "like": 0,
+          "date": "2022-01-03",
+          "text": "考的是哪个科目？"
+        },
+        {
+          "rpid": "95901114784",
+          "parent_rpid": "0",
+          "uname": "古典老人",
+          "level": 4,
+          "like": 0,
+          "date": "2021-12-21",
+          "text": "就是老有噪音啊，下次录清楚点，老师"
+        },
+        {
+          "rpid": "95909376464",
+          "parent_rpid": "95901114784",
+          "uname": "YESLAB新网工",
+          "level": 5,
+          "like": 0,
+          "date": "2021-12-21",
+          "text": "嗯，下次改进"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1JpSYBnECc",
+      "aid": 115654610979050,
+      "title": "【项目案例】企业网络设计实战指南：6大核心方案+体系化设计方法，含方案撰写框架+验收文档规范，HCIP/HCIE备考&工程落地全适配｜网络工程师必备",
+      "pubdate": "2025-12-03",
+      "url": "https://www.bilibili.com/video/BV1JpSYBnECc/",
+      "comments": [
+        {
+          "rpid": "312746259808",
+          "parent_rpid": "0",
+          "uname": "从此开始帅",
+          "level": 3,
+          "like": 1,
+          "date": "2026-08-08",
+          "text": "123"
+        },
+        {
+          "rpid": "312778814560",
+          "parent_rpid": "312746259808",
+          "uname": "网工快速入门",
+          "level": 4,
+          "like": 0,
+          "date": "2026-08-08",
+          "text": "来了，丝你了或者直接戳下方蓝色文字拿\nhttps://www.bilibili.com/read/cv42190844/?jump_opus=1"
+        },
+        {
+          "rpid": "312386264385",
+          "parent_rpid": "0",
+          "uname": "78308055",
+          "level": 2,
+          "like": 1,
+          "date": "2026-08-30",
+          "text": "123"
+        },
+        {
+          "rpid": "315832332560",
+          "parent_rpid": "312386264385",
+          "uname": "网工快速入门",
+          "level": 4,
+          "like": 0,
+          "date": "2026-08-30",
+          "text": "发你啦，看后苔"
+        },
+        {
+          "rpid": "300512247425",
+          "parent_rpid": "0",
+          "uname": "星河里的烟火",
+          "level": 4,
+          "like": 1,
+          "date": "2026-05-24",
+          "text": "123"
+        },
+        {
+          "rpid": "303559259040",
+          "parent_rpid": "300512247425",
+          "uname": "网工快速入门",
+          "level": 4,
+          "like": 0,
+          "date": "2026-05-25",
+          "text": "后苔查收，或者直接戳下方蓝色文字拿\nhttps://www.bilibili.com/read/cv42190844/?jump_opus=1"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1YS4y1a7m5",
+      "aid": 726015209,
+      "title": "HCIP DataCom H12-821实验讲解-0001题-BGP选路-郑锦程解题",
+      "pubdate": "2022-04-26",
+      "url": "https://www.bilibili.com/video/BV1YS4y1a7m5/",
+      "comments": [
+        {
+          "rpid": "121942961712",
+          "parent_rpid": "0",
+          "uname": "随缘痕迹",
+          "level": 5,
+          "like": 2,
+          "date": "2022-07-22",
+          "text": "可以发一份题库给我吗"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1uJWgz9Ed7",
+      "aid": 115228922748730,
+      "title": "计网国家级：华为技能认证教学资源数通HCIP（Advanced）11-13",
+      "pubdate": "2025-09-19",
+      "url": "https://www.bilibili.com/video/BV1uJWgz9Ed7/",
+      "comments": []
+    },
+    {
+      "bvid": "BV1xFrQYFEu7",
+      "aid": 113787273220868,
+      "title": "最新版华为数通HCIP认证题库H12-821真题讲解！附赠IP学习笔记，网工小白也能听懂，想要的兄弟一键三连自动获取~",
+      "pubdate": "2025-01-08",
+      "url": "https://www.bilibili.com/video/BV1xFrQYFEu7/",
+      "comments": [
+        {
+          "rpid": "254942477952",
+          "parent_rpid": "0",
+          "uname": "托尼老师567",
+          "level": 4,
+          "like": 2,
+          "date": "2025-02-10",
+          "text": "666[打call]"
+        },
+        {
+          "rpid": "254268242433",
+          "parent_rpid": "254942477952",
+          "uname": "婷姐讲网络",
+          "level": 4,
+          "like": 0,
+          "date": "2025-02-10",
+          "text": "麻烦看下消息中心，添加一下我们助理老师，她会发送给你"
+        },
+        {
+          "rpid": "269550948801",
+          "parent_rpid": "0",
+          "uname": "婷姐讲网络",
+          "level": 4,
+          "like": 1,
+          "date": "2025-07-31",
+          "text": "如有需要数通HCIP课件笔记+模拟器安装包+课程咨询！\n[热词系列_三连]必须关注+留言！！斯♥发我个 “777” 自动获取！"
+        },
+        {
+          "rpid": "256325984849",
+          "parent_rpid": "0",
+          "uname": "bili_26572432267",
+          "level": 3,
+          "like": 1,
+          "date": "2025-03-06",
+          "text": "怎么看题库改了没，急急急下个月就要考试了"
+        },
+        {
+          "rpid": "256398740513",
+          "parent_rpid": "256325984849",
+          "uname": "婷姐讲网络",
+          "level": 4,
+          "like": 0,
+          "date": "2025-03-07",
+          "text": "麻烦看下消息中心，添加一下我们助理老师"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1BBpozAEwD",
+      "aid": 115237193778266,
+      "title": "831题库BGP部分讲解",
+      "pubdate": "2025-09-20",
+      "url": "https://www.bilibili.com/video/BV1BBpozAEwD/",
+      "comments": [
+        {
+          "rpid": "276651828256",
+          "parent_rpid": "0",
+          "uname": "网工老郑",
+          "level": 5,
+          "like": 1,
+          "date": "2025-09-20",
+          "text": "更多课程，请看看这里吧\n https://b23.tv/mall-bUNCF-zX9IDg2hYe  https://b23.tv/mall-bUNCF-yxv2HjMYpU  https://b23.tv/mall-bUNCF-zGhWgFOVCi  https://b23.tv/mall-bUNCF-rsBk"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1F5KD6tEXk",
+      "aid": 116833663391156,
+      "title": "华为认证hcip过了，但我觉得恶心。。。这题库简直一毛一样",
+      "pubdate": "2026-06-29",
+      "url": "https://www.bilibili.com/video/BV1F5KD6tEXk/",
+      "comments": [
+        {
+          "rpid": "307467522512",
+          "parent_rpid": "0",
+          "uname": "潘多拉没有星球",
+          "level": 6,
+          "like": 3,
+          "date": "2026-06-30",
+          "text": "哟，有内鬼[吃瓜]"
+        },
+        {
+          "rpid": "304328816481",
+          "parent_rpid": "307467522512",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-06-30",
+          "text": "😂啥"
+        },
+        {
+          "rpid": "307785829680",
+          "parent_rpid": "307467522512",
+          "uname": "毓迪Yudy",
+          "level": 4,
+          "like": 0,
+          "date": "2026-07-03",
+          "text": "都是人家考完把题目带出来的，这种事情还用不上内鬼"
+        },
+        {
+          "rpid": "323752968240",
+          "parent_rpid": "307467522512",
+          "uname": "潘多拉没有星球",
+          "level": 6,
+          "like": 0,
+          "date": "2026-11-12",
+          "text": "回复 @毓迪Yudy :这不是内鬼是什么[doge][doge][doge]"
+        },
+        {
+          "rpid": "321406863521",
+          "parent_rpid": "0",
+          "uname": "江海伦-",
+          "level": 4,
+          "like": 1,
+          "date": "2026-11-27",
+          "text": "666"
+        },
+        {
+          "rpid": "321420282737",
+          "parent_rpid": "321406863521",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-11-27",
+          "text": "已发，看看消息"
+        },
+        {
+          "rpid": "315168583328",
+          "parent_rpid": "0",
+          "uname": "反派的帮手",
+          "level": 6,
+          "like": 1,
+          "date": "2026-08-26",
+          "text": "666"
+        },
+        {
+          "rpid": "311783895201",
+          "parent_rpid": "315168583328",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-08-26",
+          "text": "已发，看看消息"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1SFx96AEHn",
+      "aid": 117558103579285,
+      "title": "因为2个月考过了HCIP，说一下备考华为HCIP的强度吧！（含经验分享、资料分享、题库工具等）",
+      "pubdate": "2026-11-04",
+      "url": "https://www.bilibili.com/video/BV1SFx96AEHn/",
+      "comments": [
+        {
+          "rpid": "324992521312",
+          "parent_rpid": "0",
+          "uname": "bili_50174850060",
+          "level": 3,
+          "like": 1,
+          "date": "2026-11-24",
+          "text": "666"
+        },
+        {
+          "rpid": "321176902929",
+          "parent_rpid": "324992521312",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-11-24",
+          "text": "来了"
+        },
+        {
+          "rpid": "321176838257",
+          "parent_rpid": "324992521312",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-11-24",
+          "text": "斯你了"
+        },
+        {
+          "rpid": "324906822016",
+          "parent_rpid": "0",
+          "uname": "尚武の魂",
+          "level": 5,
+          "like": 1,
+          "date": "2026-11-23",
+          "text": "666"
+        },
+        {
+          "rpid": "321122698737",
+          "parent_rpid": "324906822016",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-11-23",
+          "text": "已发，看看消息"
+        },
+        {
+          "rpid": "324530465744",
+          "parent_rpid": "0",
+          "uname": "小军师孔明",
+          "level": 4,
+          "like": 1,
+          "date": "2026-11-20",
+          "text": "666"
+        },
+        {
+          "rpid": "320737601233",
+          "parent_rpid": "324530465744",
+          "uname": "优小希工程师",
+          "level": 4,
+          "like": 0,
+          "date": "2026-11-20",
+          "text": "丝你了"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1w65azjEYa",
+      "aid": 114350652134572,
+      "title": "【白嫖题库】华为认证2025新版数通HCIA+HCIP-Datacom题库讲解，基础精讲＋最新题库＋历年真题＋模拟冲刺（附完整版PDF）",
+      "pubdate": "2025-04-17",
+      "url": "https://www.bilibili.com/video/BV1w65azjEYa/",
+      "comments": [
+        {
+          "rpid": "260754083248",
+          "parent_rpid": "0",
+          "uname": "溜扭遛",
+          "level": 5,
+          "like": 1,
+          "date": "2025-04-19",
+          "text": "已三连[给心心]"
+        },
+        {
+          "rpid": "259864157953",
+          "parent_rpid": "260754083248",
+          "uname": "网工达达",
+          "level": 3,
+          "like": 0,
+          "date": "2025-04-19",
+          "text": "已发，注意查看消息哦"
+        },
+        {
+          "rpid": "260566626128",
+          "parent_rpid": "0",
+          "uname": "胡萝卜hu胡了",
+          "level": 3,
+          "like": 1,
+          "date": "2025-04-17",
+          "text": "已三连"
+        },
+        {
+          "rpid": "259680894753",
+          "parent_rpid": "260566626128",
+          "uname": "网工达达",
+          "level": 3,
+          "like": 0,
+          "date": "2025-04-17",
+          "text": "已发，注意查看消息"
+        },
+        {
+          "rpid": "260566507840",
+          "parent_rpid": "0",
+          "uname": "网工豆豆",
+          "level": 3,
+          "like": 1,
+          "date": "2025-04-17",
+          "text": "三连了"
+        },
+        {
+          "rpid": "259680898209",
+          "parent_rpid": "260566507840",
+          "uname": "网工达达",
+          "level": 3,
+          "like": 0,
+          "date": "2025-04-17",
+          "text": "已发，注意查看消息"
+        },
+        {
+          "rpid": "259686680209",
+          "parent_rpid": "260566507840",
+          "uname": "不爱吃饭的干饭熊",
+          "level": 3,
+          "like": 0,
+          "date": "2025-04-17",
+          "text": "已三连[星星眼]"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1C4421U7jj",
+      "aid": 1756215275,
+      "title": "小白考HCIP数通，大概要备考多久？",
+      "pubdate": "2024-07-08",
+      "url": "https://www.bilibili.com/video/BV1C4421U7jj/",
+      "comments": [
+        {
+          "rpid": "230391963504",
+          "parent_rpid": "0",
+          "uname": "小虎牙成长记",
+          "level": 5,
+          "like": 0,
+          "date": "2024-07-08",
+          "text": "有点东西！"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1sw9MBaENq",
+      "aid": 116340799047365,
+      "title": "坏消息！2026年华为认证HCIP有新变动！全网最全的HCIP报考指南、利好消息、备考经验来了！",
+      "pubdate": "2026-04-03",
+      "url": "https://www.bilibili.com/video/BV1sw9MBaENq/",
+      "comments": [
+        {
+          "rpid": "295076688545",
+          "parent_rpid": "0",
+          "uname": "壹壹叁",
+          "level": 6,
+          "like": 2,
+          "date": "2026-04-04",
+          "text": "666"
+        },
+        {
+          "rpid": "297701658592",
+          "parent_rpid": "295076688545",
+          "uname": "香菜香01",
+          "level": 5,
+          "like": 0,
+          "date": "2026-04-04",
+          "text": "非粉发不过去哦"
+        },
+        {
+          "rpid": "304475428448",
+          "parent_rpid": "0",
+          "uname": "林若沫离",
+          "level": 5,
+          "like": 1,
+          "date": "2026-06-02",
+          "text": "666"
+        },
+        {
+          "rpid": "304522674096",
+          "parent_rpid": "304475428448",
+          "uname": "香菜香01",
+          "level": 5,
+          "like": 0,
+          "date": "2026-06-03",
+          "text": "好的👌丝你啦"
+        },
+        {
+          "rpid": "299472503920",
+          "parent_rpid": "0",
+          "uname": "雲在青天_水在瓶",
+          "level": 6,
+          "like": 1,
+          "date": "2026-04-19",
+          "text": "666"
+        },
+        {
+          "rpid": "299499717488",
+          "parent_rpid": "299472503920",
+          "uname": "香菜香01",
+          "level": 5,
+          "like": 0,
+          "date": "2026-04-19",
+          "text": "好的👌"
+        },
+        {
+          "rpid": "299499677040",
+          "parent_rpid": "299472503920",
+          "uname": "香菜香01",
+          "level": 5,
+          "like": 0,
+          "date": "2026-04-19",
+          "text": "厚苔查收"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1mCxM6KEqF",
+      "aid": 117511412586027,
+      "title": "【备考必选】HCIP华为认证数通2026年精讲班  | 附题库+实验+资料 | 2026年王鹏老师《核心技术821》《高级路由831》项目+就业课，已全部更新！",
+      "pubdate": "2026-10-27",
+      "url": "https://www.bilibili.com/video/BV1mCxM6KEqF/",
+      "comments": [
+        {
+          "rpid": "325427248896",
+          "parent_rpid": "0",
+          "uname": "路一直都在yyds",
+          "level": 5,
+          "like": 1,
+          "date": "2026-11-28",
+          "text": "666"
+        },
+        {
+          "rpid": "321599081617",
+          "parent_rpid": "325427248896",
+          "uname": "网工鹏哥",
+          "level": 5,
+          "like": 0,
+          "date": "2026-11-28",
+          "text": "已发，看💬"
+        },
+        {
+          "rpid": "325183882720",
+          "parent_rpid": "0",
+          "uname": "卜那那l",
+          "level": 4,
+          "like": 1,
+          "date": "2026-11-26",
+          "text": "666"
+        },
+        {
+          "rpid": "321361472881",
+          "parent_rpid": "325183882720",
+          "uname": "网工鹏哥",
+          "level": 5,
+          "like": 0,
+          "date": "2026-11-26",
+          "text": "好的👌嘶"
+        },
+        {
+          "rpid": "321361530881",
+          "parent_rpid": "325183882720",
+          "uname": "网工鹏哥",
+          "level": 5,
+          "like": 0,
+          "date": "2026-11-26",
+          "text": "如果没看到就关一下"
+        },
+        {
+          "rpid": "322907553232",
+          "parent_rpid": "0",
+          "uname": "FinnLY1",
+          "level": 2,
+          "like": 1,
+          "date": "2026-11-04",
+          "text": "666"
+        },
+        {
+          "rpid": "319175320977",
+          "parent_rpid": "322907553232",
+          "uname": "网工鹏哥",
+          "level": 5,
+          "like": 0,
+          "date": "2026-11-04",
+          "text": "已发，看💬"
+        }
+      ]
+    },
+    {
+      "bvid": "BV1Ktps66EoX",
+      "aid": 117409323161746,
+      "title": "【2026最新版】华为数通HCIA+HCIP 零基础入门到上岸（适合小白学习）|【路由交换】【网工考证】【华为认证】【网络工程师】",
+      "pubdate": "2026-10-09",
+      "url": "https://www.bilibili.com/video/BV1Ktps66EoX/",
+      "comments": [
+        {
+          "rpid": "322327469776",
+          "parent_rpid": "0",
+          "uname": "诺言lyf",
+          "level": 2,
+          "like": 1,
+          "date": "2026-10-30",
+          "text": "666"
+        },
+        {
+          "rpid": "321941732144",
+          "parent_rpid": "0",
+          "uname": "火页2341",
+          "level": 3,
+          "like": 1,
+          "date": "2026-10-26",
+          "text": "666"
+        },
+        {
+          "rpid": "321875835072",
+          "parent_rpid": "0",
+          "uname": "bili_1528208231",
+          "level": 2,
+          "like": 1,
+          "date": "2026-10-25",
+          "text": "666"
+        }
+      ]
     }
   ]
 }
